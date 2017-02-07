@@ -1,10 +1,3 @@
-# iarc7-common
-
-Master repository for the Pitt RAS team competing in Mission 7 of the International Aerial Robotics Competition
-
-Contains common documents and notably the rosinstall to initialize the ROS workspace.
-
-
 ## RAS IARC7 2017 Software Requirements
 
 - [Ubuntu 14.04](#ubuntu-1404)
