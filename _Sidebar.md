@@ -3,6 +3,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Software Install](https://github.com/Pitt-RAS/iarc7_common/wiki/Software-Install)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Computer Vision](https://github.com/Pitt-RAS/iarc7_common/wiki/Computer-Vision)  
-[Hardware Overview](https://github.com/Pitt-RAS/iarc7_common/wiki/Hardware-Introduction)  
+[Hardware Overview](https://github.com/Pitt-RAS/iarc7_common/wiki/Hardware-Overview)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Nested Page 1]()  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Nested Page 2]() 
