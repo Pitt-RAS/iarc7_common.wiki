@@ -1,0 +1,34 @@
+# Github Basics
+
+Branching Explanation and useful commands
+
+List of Repositories
+
+# ROS Basics
+To control the quad-copter, we will be utilizing http://wiki.ros.org/ROS/Introduction[ROS] (Robot Operating System). ROS provides a framework to abstract different tasks for robot control and allow for easy code reuse. It accomplishes this by organizing code into Nodes and grouping them into packages. Each node performs a specific task and each package groups related nodes.
+
+Since having a lot of isolated nodes will not do us much good, nodes need to communicate. The communicating nodes do no necessarily need to be running on the same machine. ROS allows nodes to communicate through topics. A topic is a channel which nodes can send messages along. To receive messages from a certain topic, nodes will subscribe from to a topic and to send message to a certain topic, nodes will publish to a certain topic. As long as the name is known, any node can publish and subscribe to any topic. Multiple nodes can publish and subscribe to one topic. Similarly, a single node can publish and subscribe multiple topics. All topics and messages are a specific type.
+
+For more information on these topics you can click the ROS line in the first link to visit the ROS wiki, where they have explanations and tutorials. Additionally, I found the tutorial https://www.youtube.com/watch?v=bJB9tv4ThV4&t=0s[here] to very helpful. The next videos in the series introduce the basics for https://www.youtube.com/watch?v=2Cmdu6mkxD0[C++] and https://www.youtube.com/watch?v=DLVyc9hOvk8[Python].
+
+# Nodes
+This section is an explanation of the Nodes found in the https://docs.google.com/document/d/1G6bL1ZWBO7M2bjt8Mbjmgp6_vm0ge7d7q7qxfuhjqHU/edit[Nodes Document].
+
+Format:  
+
+* Package  
+** Node  
+*** Sub: Subscribe to a ROS topic  
+*** Pub: Publish to a ROS topic  
+*** Service client/server: Use or create a ROS service  
+*** Action client/server: Use or create a ROS action  
+*** TF: A transform from one coordinate frame to another.  
+*** Bond: Establish a bond with the specified node (used to detect node crashing)
+
+* Iarc7_sensors - Contains all the sensor nodes  
+** Altimeter - 
+** Battery - 
+* Iarc7_motion - Nodes related to https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control[Motion Control]
+** Motion Planning - 
+** Low Level Motion - 
+* Iarc7_vision - Nodes related to reading and processing images, see https://github.com/Pitt-RAS/iarc7_common/wiki/Computer-Vision[Computer Vision]
