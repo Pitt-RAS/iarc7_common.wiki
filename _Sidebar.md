@@ -1,6 +1,6 @@
 [Home](https://github.com/Pitt-RAS/iarc7_common/wiki)  
 [Software Overview](https://github.com/Pitt-RAS/iarc7_common/wiki/Software-Introduction)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Nested Page 1]()  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Software Install](https://github.com/Pitt-RAS/iarc7_common/wiki/Software-Install)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Nested Page 2]()   
 [Hardware Overview](https://github.com/Pitt-RAS/iarc7_common/wiki/Hardware-Introduction)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Nested Page 1]()  
