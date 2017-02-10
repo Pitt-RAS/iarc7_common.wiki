@@ -14,6 +14,8 @@ For more information on these topics you can click the ROS line in the first lin
 # Nodes
 This section is an explanation of the Nodes found in the https://docs.google.com/document/d/1G6bL1ZWBO7M2bjt8Mbjmgp6_vm0ge7d7q7qxfuhjqHU/edit[Nodes Document].
 
+*We are keeping the same format of the document found in google drive for now but please do not simply reiterate it here. We'd like this section to be an explanation. Explain the package, its nodes, the files that belong to nodes, what each file does, etc. Link as many resources as you feel are necessary*
+
 Format:  
 
 * Package  
