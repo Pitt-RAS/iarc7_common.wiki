@@ -13,6 +13,12 @@ Since having a lot of isolated nodes will not do us much good, nodes need to com
 
 For more information on these topics you can click the ROS line in the first link to visit the ROS wiki, where they have explanations and tutorials. Additionally, I found the tutorial https://www.youtube.com/watch?v=bJB9tv4ThV4&t=0s[here] to very helpful. The next videos in the series introduce the basics for https://www.youtube.com/watch?v=2Cmdu6mkxD0[C++] and https://www.youtube.com/watch?v=DLVyc9hOvk8[Python].
 
+= Transforms
+
+ROS has a transform framework which lets you publish and use data about where different parts of your robot are in relation to each other.  For more information, look http://wiki.ros.org/tf2[here].  Here's our TF tree (i.e. all the coordinate frames we have, who's publishing them, and some stats about how fast they get published:
+
+image: images/frames.png[]
+
 = Nodes
 
 This section is an explanation of the Nodes found in the https://docs.google.com/document/d/1G6bL1ZWBO7M2bjt8Mbjmgp6_vm0ge7d7q7qxfuhjqHU/edit[Nodes Document].
