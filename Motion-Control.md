@@ -1,4 +1,4 @@
-#Motion Control Basics
+# Motion Control Basics
 
 Motion control is the same as any type of control except we're specifically controlling motion. Most controllers act the same way, calculate the error and work to decrease the error until it is 0.t The error is the difference between where you want to be and where you are.
 
