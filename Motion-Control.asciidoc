@@ -1,0 +1,24 @@
+= Motion Control Basics
+
+Motion control is the same as any type of control except we're specifically controlling motion. Most controllers act the same way, calculate the error and work to decrease the error until it is 0.t The error is the difference between where you want to be and where you are.
+
+=iarc7_motion
+
+== Motion Planning
+
+* Files
+
+== Low Level Motion
+
+** Acceleration Planner.cpp
+
+The acceleration planner is basically just a queue of velocities that are organized by time.
+
+*** AccelerationPlanner (constructer)
+
+   This function does this and has these variables
+  **** Variables
+** LowLevelMotionController.cpp
+** PidController.cpp
+** QuadTwistRequestLimiter.cpp
+** QuadVelocityController.cpp
