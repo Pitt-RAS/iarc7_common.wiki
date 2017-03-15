@@ -6,7 +6,7 @@ Motion control is the same as any type of control except we're specifically cont
 
 Now we need to breakdown the files in the node to understand how we achieve this.
 
-## Acceleration Planner.cpp
+### Acceleration Planner.cpp
 
    The acceleration planner does this
 
@@ -14,7 +14,7 @@ Now we need to breakdown the files in the node to understand how we achieve this
 
      This function does this and has these variables
     * Variables
-## LowLevelMotionController.cpp
-## PidController.cpp
-## QuadTwistRequestLimiter.cpp
-## QuadVelocityController.cpp
+### LowLevelMotionController.cpp
+### PidController.cpp
+### QuadTwistRequestLimiter.cpp
+### QuadVelocityController.cpp
