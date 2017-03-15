@@ -8,12 +8,12 @@ Now we need to breakdown the files in the node to understand how we achieve this
 
 ### Acceleration Planner.cpp
 
-   The acceleration planner does this
+The acceleration planner does this
 
-  * AccelerationPlanner (constructer)
+ * AccelerationPlanner (constructer)
 
-     This function does this and has these variables
-    * Variables
+    This function does this and has these variables
+   * Variables
 ### LowLevelMotionController.cpp
 ### PidController.cpp
 ### QuadTwistRequestLimiter.cpp
