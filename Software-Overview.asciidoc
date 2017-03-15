@@ -62,7 +62,7 @@ Format:
 * `iarc7_motion` - Nodes related to https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control[Motion Control]
 
 ** Motion Planning - This node takes in high-level actions (like waypoints or objects to track) and outputs velocities so that the quad executes those actions.  This node also takes obstacles into account and guarantees that we don't hit anything even if the action we're executing would naively take us through an obstacle.  The one subscription listed here is for the obstacle avoidance algorithm; individual tasks will have their own subscriptions depending on what they're trying to do, those aren't listed here.
-*** Files: almost everything in the `scripts` directory
+*** Files: almost everything in the `iarc7_motion>src>iar7motion` directory
 **** Entry point: `scripts/motion_planner.py`
 **** Obstacle avoidance: `scripts/obstacle_avoider.py` - will use some version of a https://en.wikipedia.org/wiki/Velocity_obstacle[velocity obstacle algorithm] to make sure our velocity is safe
 
