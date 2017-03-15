@@ -14,7 +14,7 @@ Motion control is the same as any type of control except we're specifically cont
 ** The acceleration planner is basically just a queue of velocities that are organized by time.
 ** AccelerationPlanner (constructer)
 *** Variables
-** LowLevelMotionController.cpp
-** PidController.cpp
-** QuadTwistRequestLimiter.cpp
-** QuadVelocityController.cpp
+* LowLevelMotionController.cpp
+* PidController.cpp
+* QuadTwistRequestLimiter.cpp
+* QuadVelocityController.cpp
