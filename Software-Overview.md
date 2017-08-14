@@ -1,32 +1,33 @@
-= Github Basics
+## Github Basics
 
-Basic info on how to use git and GitHub can be found in the club's general resources document https://drive.google.com/open?id=1YG0Tvi5aRFV_RKed7fp8Z_H5kFVOGHDfYHj003DmArQ[here].  A good tutorial if you're just getting started is http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners[this one].  We do all of our stuff for IARC on branches, so even if you know how to use git but haven't used branches much, it would be good to take a look at the part of that tutorial that goes through making a branch and a pull request.
+Basic info on how to use git and GitHub can be found in the club's general resources document [here](https://drive.google.com/open?id=1YG0Tvi5aRFV_RKed7fp8Z_H5kFVOGHDfYHj003DmArQ).  A good tutorial if you're just getting started is [this one](http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners).  We do all of our stuff for IARC on branches, so even if you know how to use git but haven't used branches much, it would be good to take a look at the part of that tutorial that goes through making a branch and a pull request.
 
-= List of Repositories
+## List of Repositories
 
-All of the repositories in the https://github.com/Pitt-RAS[Pitt-RAS organization] that start with `iarc7_` belong to the IARC team, along with the https://github.com/Pitt-RAS/cleanflight[cleanflight] repository.  If you're a member of the Pitt-RAS organization, our repositories are all owned by the IARC7-2017 team.
+All of the repositories in the [Pitt-RAS](https://github.com/Pitt-RAS) that start with `iarc7_` belong to the IARC team, along with the [cleanflight](https://github.com/Pitt-RAS/cleanflight) repository.  If you're a member of the Pitt-RAS organization, our repositories are all owned by the IARC7-2017 team.
 
-= ROS Basics
-To control the quad-copter, we will be utilizing http://wiki.ros.org/ROS/Introduction[ROS] (Robot Operating System). ROS provides a framework to abstract different tasks for robot control and allow for easy code reuse. It accomplishes this by organizing code into Nodes and grouping them into packages. Each node performs a specific task and each package groups related nodes.
+## ROS Basics
+To control the drone, we will be utilizing [ROS](http://wiki.ros.org/ROS/Introduction) (Robot Operating System). ROS provides a framework to abstract different tasks for robot control and allow for easy code reuse. It accomplishes this by organizing code into Nodes and grouping them into packages. Each node performs a specific task and each package groups related nodes.
 
 Since having a lot of isolated nodes will not do us much good, nodes need to communicate. The communicating nodes do no necessarily need to be running on the same machine. ROS allows nodes to communicate through topics. A topic is a channel which nodes can send messages along. To receive messages from a certain topic, nodes will subscribe from to a topic and to send message to a certain topic, nodes will publish to a certain topic. As long as the name is known, any node can publish and subscribe to any topic. Multiple nodes can publish and subscribe to one topic. Similarly, a single node can publish and subscribe multiple topics. All topics and messages are a specific type.
 
-For more information on these topics you can click the ROS line in the first link to visit the ROS wiki, where they have explanations and tutorials. Additionally, I found the tutorial https://www.youtube.com/watch?v=bJB9tv4ThV4&t=0s[here] to very helpful. The next videos in the series introduce the basics for https://www.youtube.com/watch?v=2Cmdu6mkxD0[C++] and https://www.youtube.com/watch?v=DLVyc9hOvk8[Python].
+For more information on these topics you can click the ROS line in the first link to visit the ROS wiki, where they have explanations and tutorials. Additionally, I found the tutorial [here](https://www.youtube.com/watch?v=bJB9tv4ThV4&t=0s) to very helpful. The next videos in the series introduce the basics for [C++](https://www.youtube.com/watch?v=2Cmdu6mkxD0) and [Python](https://www.youtube.com/watch?v=DLVyc9hOvk8).
 
-= Transforms
+## Transforms
 
-ROS has a transform framework which lets you publish and use data about where different parts of your robot are in relation to each other.  For more information, look http://wiki.ros.org/tf2[here].  Here's our TF tree (i.e. all the coordinate frames we have, who's publishing them, and some stats about how fast they get published:
+ROS has a transform framework which lets you publish and use data about where different parts of your robot are in relation to each other.  For more information, look [here](http://wiki.ros.org/tf2).  Here's our TF tree (i.e. all the coordinate frames we have, who's publishing them, and some stats about how fast they get published:
 
-image: images/frames.png[]
+![tf tree](images/frames.png)
 
-= Nodes
+## Nodes
 
-This section is an explanation of the Nodes found in the https://docs.google.com/document/d/1G6bL1ZWBO7M2bjt8Mbjmgp6_vm0ge7d7q7qxfuhjqHU/edit[Nodes Document].
+This section is an explanation of the Nodes found in the [Nodes Document](https://docs.google.com/document/d/1G6bL1ZWBO7M2bjt8Mbjmgp6_vm0ge7d7q7qxfuhjqHU/edit).
 
 Here's what our nodes currently look like (ellipses are nodes, arrows are topics):
-image: images/rosgraph.png[]
 
-*We are keeping the same format of the document found in google drive for now but please do not simply reiterate it here. We'd like this section to be an explanation. Explain the package, its nodes, the files that belong to nodes, what each file does, etc. Link as many resources as you feel are necessary*
+![rosgraph](images/rosgraph.png)
+
+**We are keeping the same format of the document found in google drive for now but please do not simply reiterate it here. We'd like this section to be an explanation. Explain the package, its nodes, the files that belong to nodes, what each file does, etc. Link as many resources as you feel are necessary**
 
 Format:
 
