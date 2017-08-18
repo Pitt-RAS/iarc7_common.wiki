@@ -1,8 +1,26 @@
-[Home](https://github.com/Pitt-RAS/iarc7_common/wiki)  
-[Software Overview](https://github.com/Pitt-RAS/iarc7_common/wiki/Software-Overview)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Computer Vision](https://github.com/Pitt-RAS/iarc7_common/wiki/Computer-Vision)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Flight Controller](https://github.com/Pitt-RAS/iarc7_common/wiki/Flight-Controller)  
-[Hardware Overview](https://github.com/Pitt-RAS/iarc7_common/wiki/Hardware-Overview)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Nested Page 1]()  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Nested Page 2]() 
+## [Home](https://github.com/Pitt-RAS/iarc7_common/wiki)
+
+## [Software Overview](Software-Overview)
+
+[Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control)
+- [Motion Planner](Motion-Planner)
+- [Low Level Motion Controller](Low-Level-Motion-Controller)
+
+[[Safety]]
+
+[Flight Controller](Flight-Controller)
+
+[[Sensing]]
+- [State Estimation](State-Estimation)
+- [Roomba Finding](Roomba-Finding)
+- [Obstacle Detection](Obstacle-Detection)
+
+## [[Electrical]]
+[Control Board](Control-Board)
+[Wiring Harness](Wiring-Harness)
+[E-Kill Board](E-Kill-Board)
+
+## [[Mechanical]]
+[Shock Absorbers](Shock-Absorbers)
+[[Propulsion]]
+[SolidWorks Modeling](SolidWorks-Modeling)
