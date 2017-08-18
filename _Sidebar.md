@@ -2,7 +2,7 @@
 
 ## [Software Overview](Software-Overview)
 
-[Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control)
+[Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control-Stack)
 - [Motion Planner](Motion-Planner)
 - [Low Level Motion Controller](Low-Level-Motion-Controller)
 
