@@ -1,3 +1,5 @@
+**Instructions to install and set up our software can be found on the [iarc7_common README](https://github.com/Pitt-RAS/iarc7_common).**
+
 ## Github Basics
 
 Basic info on how to use git and GitHub can be found in the club's general resources document [here](https://drive.google.com/open?id=1YG0Tvi5aRFV_RKed7fp8Z_H5kFVOGHDfYHj003DmArQ).  A good tutorial if you're just getting started is [this one](http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners).  We do all of our stuff for IARC on branches, so even if you know how to use git but haven't used branches much, it would be good to take a look at the part of that tutorial that goes through making a branch and a pull request.
