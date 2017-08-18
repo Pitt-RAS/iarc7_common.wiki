@@ -16,11 +16,17 @@
 - [Obstacle Detection](Obstacle-Detection)
 
 ## [[Electrical]]
+
 [Control Board](Control-Board)
+
 [Wiring Harness](Wiring-Harness)
+
 [E-Kill Board](E-Kill-Board)
 
 ## [[Mechanical]]
+
 [Shock Absorbers](Shock-Absorbers)
+
 [[Propulsion]]
+
 [SolidWorks Modeling](SolidWorks-Modeling)
