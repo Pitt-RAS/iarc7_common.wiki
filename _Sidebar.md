@@ -2,31 +2,31 @@
 
 ## [Software Overview](Software-Overview)
 
-[Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control-Stack)
+### [Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control-Stack)
 - [Motion Planner](Motion-Planner)
 - [Low Level Motion Controller](Low-Level-Motion-Controller)
 
-[[Safety]]
+### [[Safety]]
 
-[Flight Controller](Flight-Controller)
+### [Flight Controller](Flight-Controller)
 
-[[Sensing]]
+### [[Sensing]]
 - [State Estimation](State-Estimation)
 - [Roomba Finding](Roomba-Finding)
 - [Obstacle Detection](Obstacle-Detection)
 
 ## [[Electrical]]
 
-[Control Board](Control-Board)
+### [Control Board](Control-Board)
 
-[Wiring Harness](Wiring-Harness)
+### [Wiring Harness](Wiring-Harness)
 
-[E-Kill Board](E-Kill-Board)
+### [E-Kill Board](E-Kill-Board)
 
 ## [[Mechanical]]
 
-[Shock Absorbers](Shock-Absorbers)
+### [Shock Absorbers](Shock-Absorbers)
 
-[[Propulsion]]
+### [[Propulsion]]
 
-[SolidWorks Modeling](SolidWorks-Modeling)
+### [SolidWorks Modeling](SolidWorks-Modeling)
