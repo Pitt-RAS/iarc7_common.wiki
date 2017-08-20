@@ -10,7 +10,7 @@
 
 ### [Flight Controller](Flight-Controller)
 
-### [[Sensing]]
+### [[Perception]]
 - [State Estimation](State-Estimation)
 - [Roomba Finding](Roomba-Finding)
 - [Obstacle Detection](Obstacle-Detection)
