@@ -1,0 +1,1 @@
+Perception basically means all of the drone's means of measuring the world.  It includes the [drone's measurements of its own state](State-Estimation) (such as orientation, velocity, and position), its [tracking of ground robots](Roomba-Tracking), and its [obstacle detection](Obstacle-Detection).
