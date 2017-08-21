@@ -1,4 +1,4 @@
-**Instructions to install and set up our software can be found on the [iarc7_common README](https://github.com/Pitt-RAS/iarc7_common).**
+**Instructions to install and set up our software can be found on the [iarc7\_common README](https://github.com/Pitt-RAS/iarc7_common).**
 
 ## Github Basics
 
@@ -6,7 +6,7 @@ Basic info on how to use git and GitHub can be found in the club's general resou
 
 ## List of Repositories
 
-All of the repositories in the [Pitt-RAS](https://github.com/Pitt-RAS) that start with `iarc7_` belong to the IARC team, along with the [cleanflight](https://github.com/Pitt-RAS/cleanflight) repository.  If you're a member of the Pitt-RAS organization, our repositories are all owned by the IARC7-2017 team.
+All of the repositories in the [Pitt-RAS organization](https://github.com/Pitt-RAS) that start with `iarc7_` belong to the IARC team, along with the [cleanflight](https://github.com/Pitt-RAS/cleanflight) repository.  If you're a member of the Pitt-RAS organization, our repositories are all owned by the IARC7-2017 team.
 
 ## ROS Basics
 To control the drone, we will be utilizing [ROS](http://wiki.ros.org/ROS/Introduction) (Robot Operating System). ROS provides a framework to abstract different tasks for robot control and allow for easy code reuse. It accomplishes this by organizing code into Nodes and grouping them into packages. Each node performs a specific task and each package groups related nodes.  If you would like to work on the software for IARC and haven't used ROS before, the [ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a great place to start.

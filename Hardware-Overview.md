@@ -18,7 +18,7 @@ This sensor is actually part of the flight controller, and contains an Accelerom
 We have two time-of-flight laser rangefinders which we use as altimeters.  The first is a LidarLite v2, which gives good measurements from about 0.5m up to several tens of meters, and the second is a VL53L0X, which gives good measurements from 0 up to about 1.5m.
 
 ### Contact Switches
-We have limit switches triggered by plungers on each of our landing gear, as shown in [this render](http://pittras.org/assets/images/posts/post-update-iarc-postmortem-2017-08-05/switch-assembly-render.png).  These allow us to know exactly when we leave the ground so that we can calibrate a thrust model which can calculate our acceleration from our throttle, battery voltage, and altitude.
+We have limit switches triggered by plungers on each of our landing gear, as shown in [this render](images/switch-assembly-render.png).  These allow us to know exactly when we leave the ground so that we can calibrate a thrust model which can calculate our acceleration from our throttle, battery voltage, and altitude.
 
 ### Laser Scanner (RPLIDAR A2)
 This is a standard planar laser scanner (essentially a laser rangefinder that takes lots of measurements while spinning very fast) which is used for obstacle detection.
