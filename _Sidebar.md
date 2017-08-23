@@ -1,5 +1,3 @@
-# [Home](https://github.com/Pitt-RAS/iarc7_common/wiki)
-
 ## [Software](Software-Overview)
 
 ### [[Abstracts]]
