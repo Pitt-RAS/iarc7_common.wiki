@@ -1,0 +1,1 @@
+The [`iarc7_abstract`](https://github.com/Pitt-RAS/iarc7_abstract) package contains very high-level programs (or "abstracts") that define what the quad should do.  The general idea is that these are very hardware-agnostic, they act like the drone is a single object that can execute high-level commands such as "go here" or "push this button."
