@@ -1,10 +1,10 @@
-The Control Board is a sensor interfacing board that allows a variety of sensors to be read and sent to the main control computer. The board is designed to connect directly to a [ConnectTech Orbitty Carrier Board](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/)
+The Control Board is a sensor interfacing board that allows a variety of sensors to be read and sent to the main control computer. The board is designed to connect directly to a [ConnectTech Orbitty Carrier Board](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/).
 
 # Schematics
-The Eagle Schematics for the board can be found [here](https://github.com/Pitt-RAS/IARC-2016-2017-Control)
+The Eagle Schematics for the board can be found [here](https://github.com/Pitt-RAS/IARC-2016-2017-Control).
 
 # Firmware
-The firmware for the board can be found [here](https://github.com/Pitt-RAS/iarc7_control_board_firmware)
+The firmware for the board can be found [here](https://github.com/Pitt-RAS/iarc7_control_board_firmware).
 
 # Feature List
 * Teensy 3.2 for processing
