@@ -26,4 +26,4 @@ The PWM signal is translated by the one-shot trigger to transistor level logic w
 
 # Schematics
 
-The KiCad schematics for the V1.0 drone can be found [here](https://github.com/Pitt-RAS/IARC-2016-2017-Safety-Switch)
+The KiCad schematics for the V1.0 drone's safety switch can be found [here](https://github.com/Pitt-RAS/IARC-2016-2017-Safety-Switch)
