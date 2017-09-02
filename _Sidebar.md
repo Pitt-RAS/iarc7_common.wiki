@@ -6,7 +6,7 @@
 - [Low Level Motion Controller](Low-Level-Motion-Controller)
 - [Motion Planner](Motion-Planner)
 
-### [[Safety]]
+### [[Node Status Monitoring (Safety)]]
 
 ### [Flight Controller](Flight-Controller)
 
