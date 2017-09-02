@@ -1,1 +1,1 @@
-A good description of our current landing gear setup can be found in the 2016-2017 technical postmortem just above the electronics section. (2016-2017 Technical Postmortem)[http://pittras.org/projects/2017-iarc/2017/08/05/update-iarc-technical-postmortem.html]
+A good description of our current landing gear setup can be found in the 2016-2017 technical postmortem just above the electronics section. [2016-2017 Technical Postmortem](http://pittras.org/projects/2017-iarc/2017/08/05/update-iarc-technical-postmortem.html)
