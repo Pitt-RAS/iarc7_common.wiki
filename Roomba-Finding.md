@@ -1,13 +1,10 @@
-# The General Hough Transform
-
 ## Overview of current usage and application
 To date, we have been using OpenCV 2.4.13's version of the General Hough Transform (as the Jetson TX2 has a number of optimizations for that specific version of OpenCV. For details, check out [eLinux)](http://elinux.org/Jetson/Computer_Vision_Performance). However, we will be moving to version 3, since we haven't been getting much out of the 2.4.13 specific optimizations. So most of the information I give you right now will be somewhat outdated, but it will be useful for understanding code that has been written already.
 
 First of all, what is the General Hough Transform? It helps to look at descriptions for the Hough Line/Circle transform to understand what a Hough Transform is. 
 
-[Hough Circle](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/hough_circle/hough_circle.html)
-
-[Hough Line](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/hough_lines/hough_lines.html)
+- [Hough Circle](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/hough_circle/hough_circle.html)
+- [Hough Line](http://docs.opencv.org/2.4/doc/tutorials/imgproc/imgtrans/hough_lines/hough_lines.html)
 
 And if you really want to know how the General Hough Transform works on a detailed level, I recommend you read this [paper](http://www.eng.tau.ac.il/~cvapps/Supplement/%5B%201981%20%5%20Generalizing%20the%20Hough%20Transform%20to%20Detect%20Arbitrary%20Shapes.pdf).
 
