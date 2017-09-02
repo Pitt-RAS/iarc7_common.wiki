@@ -22,4 +22,8 @@ The E-Kill circuit consists of three major parts at a high level.
 * A circuit breaker comprised of enhancement mode MOSFETs.
 
 The radio receiver obtains input from the kill switch transmitter. The receiver outputs a servo driving PWM signal.
-The PWM signal is translated by the one-shot trigger to transistor level logic which controls whether the power MOSFETs permit power or not. 
+The PWM signal is translated by the one-shot trigger to transistor level logic which controls whether the power MOSFETs permit power or not.
+
+# Schematics
+
+The KiCad schematics for the V1.0 drone can be found [here](https://github.com/Pitt-RAS/IARC-2016-2017-Safety-Switch)
