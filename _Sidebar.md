@@ -34,5 +34,3 @@
 ### [[Sensors]]
 
 ### [Shock Absorbers](Shock-Absorbers)
-
-### [SolidWorks Modeling](SolidWorks-Modeling)
