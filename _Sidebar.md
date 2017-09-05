@@ -7,7 +7,7 @@
 ### [Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control-Stack)
 - [Low Level Motion](Low-Level-Motion)
 - [Motion Planner](Motion-Planner)
-- [Task Creation and Testing](Task-Testing)
+- [Task Creation and Testing](Task-Creation-and-Testing)
 
 ### [[Node Status Monitoring (Safety)]]
 
