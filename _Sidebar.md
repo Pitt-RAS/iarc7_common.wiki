@@ -1,5 +1,7 @@
 ## [Software](Software-Overview)
 
+## [Installation](Installation)
+
 ### [[Abstracts]]
 
 ### [Motion Control](https://github.com/Pitt-RAS/iarc7_common/wiki/Motion-Control-Stack)
