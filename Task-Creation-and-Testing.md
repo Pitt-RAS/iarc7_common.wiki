@@ -17,4 +17,5 @@ Example:
 
 
 Now you can test your task! Just open a terminal and type:
+
 **roslaunch iarc7_launch your_task_name.launch sim:=true**
