@@ -4,7 +4,7 @@
 
 Example:
 
-![iarc_task_action_server.py changes](images/safety_config_changes.png)
+![iarc_task_action_server.py changes](images/action_server_changes.png)
 
 3) Create a test abstract in iarc7_abstracts (see track_roomba.py)
 4) Create a launch file in iarc7_launch (see track_roomba.launch)
