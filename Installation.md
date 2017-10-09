@@ -188,7 +188,7 @@ Install ROS support for MORSE (Note: DO NOT install `python3-rospkg` with `apt-g
 
 Download iarc7\_simulator (instructions copied from https://github.com/Pitt-RAS/iarc7_simulator)
 
-    cd ~/iarc7 && /
+    cd ~/iarc7 && \
     wstool merge -t src iarc7_common/simulator.rosinstall;
 
 If this is your first time setting up an iarc workspace run
