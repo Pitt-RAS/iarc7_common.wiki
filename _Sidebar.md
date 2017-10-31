@@ -14,6 +14,8 @@
 ### [[Node Status Monitoring (Safety)]]
 
 ### [Flight Controller](Flight-Controller)
+- [v1.0 - Cleanflight](Drone-V1.0---Cleanflight)
+- [v2.0 - Pixhawk](Pixhawk)
 
 ### [[Perception]]
 - [Obstacle Detection](Obstacle-Detection)
