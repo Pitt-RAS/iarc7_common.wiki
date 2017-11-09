@@ -41,3 +41,6 @@ Runs a separate filter for each IMU.  By default, both filters are turned on and
 ### Parameters
 
 Parameters for the EKF's can be found here: http://ardupilot.org/copter/docs/parameters.html
+--------------------------------------------------------------------------------------------------------------------------
+PX4 Useful Documentation:
+http://discuss.px4.io/t/control-loop-architecture/3114
