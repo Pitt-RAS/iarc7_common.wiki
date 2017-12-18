@@ -60,35 +60,29 @@ The full instructions are here but you shouldn't need them: https://gist.github.
 
 Enable NVIDIA drivers (this depends on what GPU you have, you'll need to look up instructions online)
 
-Select the gcc-5 compiler using the onscreen prompts
-
-    sudo update-alternatives --config gcc
-
-Download the CUDA 8 package
+Download the CUDA 9 package
 
     cd ~/Downloads && \
-    wget https://developer.nvidia.com/compute/cuda/8.0/Prod2/local_installers/cuda_8.0.61_375.26_linux-run && \
-    mv cuda_8.0.61_375.26_linux-run.1 cuda_8.0.61_375.26_linux.run && \
-    chmod +x cuda_8.0.61_375.26_linux.run && \
-    sudo ./cuda_8.0.61_375.26_linux.run --silent --toolkit --samples --override
-
-If continuing to install opencv do not switch back to gcc-6 using update-alternatives. Otherwise switch back to gcc-6
-
-    sudo update-alternatives --config gcc
+    wget https://developer.nvidia.com/compute/cuda/9.1/Prod/local_installers/cuda_9.1.85_387.26_linux && \
+    mv cuda_9.1.85_387.26_linux cuda_9.1.85_387.26_linux.run && \
+    chmod +x cuda_9.1.85_387.26_linux.run && \
+    sudo ./cuda_9.1.85_387.26_linux.run --silent --toolkit --samples --override
 
 ### Installing OpenCV
 
-Select the gcc-5 compiler using the onscreen prompts
-
-    sudo update-alternatives --config gcc
-
-It is easiest to install OpenCV from source given that we are using a specific version. Use version 2.4.13 (this is the version that OpenCV4Tegra is based on).
+It is easiest to install OpenCV from source given that we are using a specific version. Use version 3.3.1.
 
 Unzip this snapshot of source in your home directory:
 
     https://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.13/opencv-2.4.13.zip/download
 
 The instructions for install opencv are based off of this guide [here](http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html).
+
+Download this source tarball
+
+    cd ~/iarc7 && \
+    wget https://github.com/opencv/opencv/archive/3.3.1.tar.gz && \
+    tar -xvsf 3.3.1.tar.gz;
 
 Install packages
 
@@ -98,10 +92,10 @@ Install packages
 
 Setup build directory
 
-    cd ~/opencv-2.4.13 && \
+    cd ~/iarc7/opencv-3.3.1 && \
     mkdir release && \
     cd release && \
-    cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local ..;
+    cmake -D CMAKE_BUILD_TYPE=Release -D CUDA_FAST_MATH=ON -D CMAKE_INSTALL_PREFIX=/usr/local ..;
 
 Build, replace the number for with the number of cores you have (This will take a hot minute)
 
