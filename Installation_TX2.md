@@ -1,5 +1,7 @@
 http://dev.t7.ai/jetson/opencv/
 
+https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
+
 Setting up Jetson list card:
 Max performance is enabled by a systemd service (high-performance.service) that calls a shell script (/home/ubuntu/high_performance.sh)
 
