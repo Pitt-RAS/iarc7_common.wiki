@@ -6,7 +6,7 @@ Note: The default install instructions for these packages will not work.  You ca
 
 - [Ubuntu 16.04](#ubuntu-1604)
 - [ROS Kinetic](#installing-ros-kinetic)
-- [gcc7 and gcc5](#installing-gcc7)
+- [gcc6 and gcc5](#installing-gcc6)
 - [CUDA](#installing-cuda-nvidia-cards-only-non-nvidia-users-can-skip-this-part)
 - [OpenCV 2.4.13](#installing-opencv)
 - [wstool](#setting-up-a-workspace-with-wstool)
@@ -40,7 +40,7 @@ sudo rosdep init && \
 rosdep update
 ```
 
-### Installing gcc7
+### Installing gcc6
 
 Run the following, you can copy and paste as one command:
 
@@ -50,8 +50,8 @@ Run the following, you can copy and paste as one command:
     sudo apt-get update && \
     sudo apt-get install gcc-snapshot -y && \
     sudo apt-get update && \
-    sudo apt-get install gcc-7 g++-7 -y && \
-    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7 && \
+    sudo apt-get install gcc-6 g++-6 -y && \
+    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6 && \
     sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5;
 
 This snippet was originally derived from here: https://gist.github.com/application2000/73fd6f4bf1be6600a2cf9f56315a2d91
@@ -69,6 +69,10 @@ Download the CUDA 9 package
     sudo ./cuda_9.1.85_387.26_linux.run --silent --toolkit --samples --override
 
 ### Installing OpenCV
+
+Switch to gcc5
+
+    sudo update-alternatives --config gcc
 
 It is easiest to install OpenCV from source given that we are using a specific version. Use version 3.3.1.
 
@@ -100,6 +104,8 @@ Build, replace the number for with the number of cores you have (This will take 
 Install
 
     sudo make install
+
+Remember to switch back to gcc6 once OpenCV is installed.
 
 ### Setting up a workspace with `wstool`
 
