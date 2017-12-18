@@ -156,13 +156,14 @@ Install required packages:
 Download and unzip blender:
 We need this specific version because it matches the system python version.
 
-    cd ~ && \
+    cd ~/iarc7 && \
     wget http://download.blender.org/release/Blender2.78/blender-2.78c-linux-glibc219-x86_64.tar.bz2 && \
     tar xvjf blender-2.78c-linux-glibc219-x86_64.tar.bz2;
 
 Clone the latest morse and build/install it:
 
-    git clone https://github.com/morse-simulator/morse.git && \
+    cd ~/iarc7 && \
+    git clone --depth 1 https://github.com/morse-simulator/morse.git && \
     cd morse && \
     mkdir build && cd build && \
     cmake .. && \
@@ -170,7 +171,7 @@ Clone the latest morse and build/install it:
 
 Add blender environment variable, assumes you installed blender in your home directory:
 
-    echo "export MORSE_BLENDER="~/blender-2.78c-linux-glibc219-x86_64/blender" ">> ~/.bashrc && \
+    echo "export MORSE_BLENDER="~/iarc7/blender-2.78c-linux-glibc219-x86_64/blender" ">> ~/.bashrc && \
     source ~/.bashrc;
 
 Check if everything is ok with:
@@ -180,14 +181,14 @@ Check if everything is ok with:
 Install ROS support for MORSE (Note: DO NOT install `python3-rospkg` with `apt-get`)
 
     sudo apt-get install python3-pip && \
-    pip3 install --ignore-installed --install-option="--prefix=~/blender-2.78c-linux-glibc219-x86_64/2.78/python" rospkg catkin_pkg
+    pip3 install --ignore-installed --install-option="--prefix=~/iarc7/blender-2.78c-linux-glibc219-x86_64/2.78/python" rospkg catkin_pkg
 
 Download iarc7\_simulator (instructions copied from https://github.com/Pitt-RAS/iarc7_simulator)
 
     cd ~/iarc7 && \
     wstool merge -t src iarc7_common/simulator.rosinstall;
 
-If this is your first time setting up an iarc workspace run
+Update your repos to pull the simulator repository down
 
     wstool update -t src
 
@@ -199,7 +200,7 @@ Now import and compile the sim
     cd ~/iarc7 && \
     catkin_make;
 
-To launch the simulator (It won't do anything, just render the scene)
+To launch the simulator (It won't do anything, just render the scene) (It will also put a lot of errors in the terminal. Don't worry about it this is just a test)
 
     roslaunch iarc7_simulator morse.launch
 
