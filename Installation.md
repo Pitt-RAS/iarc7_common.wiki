@@ -40,21 +40,21 @@ sudo rosdep init && \
 rosdep update
 ```
 
-### Installing gcc6
+### Installing gcc7
 
 Run the following, you can copy and paste as one command:
 
     sudo apt-get update && \
-    sudo apt-get install build-essential software-properties-common -y && \
-    sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
-    sudo apt-get update && \
-    sudo apt-get install gcc-snapshot -y && \
-    sudo apt-get update && \
-    sudo apt-get install gcc-6 g++-6 -y && \
-    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6 && \
-    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5;
+sudo apt-get install build-essential software-properties-common -y && \
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
+sudo apt-get update && \
+sudo apt-get install gcc-snapshot -y && \
+sudo apt-get update && \
+sudo apt-get install gcc-7 g++-7 -y && \
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-7 && \
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5;
 
-The full instructions are here but you shouldn't need them: https://gist.github.com/application2000/73fd6f4bf1be6600a2cf9f56315a2d91
+This snippet was originally derived from here: https://gist.github.com/application2000/73fd6f4bf1be6600a2cf9f56315a2d91
 
 ### Installing CUDA (NVIDIA cards only, non-NVIDIA users can skip this part)
 
