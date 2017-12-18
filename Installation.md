@@ -63,10 +63,10 @@ Enable NVIDIA drivers (this depends on what GPU you have, you'll need to look up
 Download the CUDA 9 package
 
     cd ~/Downloads && \
-    wget https://developer.nvidia.com/compute/cuda/9.1/Prod/local_installers/cuda_9.1.85_387.26_linux && \
-    mv cuda_9.1.85_387.26_linux cuda_9.1.85_387.26_linux.run && \
-    chmod +x cuda_9.1.85_387.26_linux.run && \
-    sudo ./cuda_9.1.85_387.26_linux.run --silent --toolkit --samples --override
+    wget https://developer.nvidia.com/compute/cuda/9.0/Prod/local_installers/cuda_9.0.176_384.81_linux-run && \
+    mv cuda_9.0.176_384.81_linux-run cuda_9.0.176_384.81_linux-run.run && \
+    chmod +x cuda_9.0.176_384.81_linux-run.run && \
+    sudo ./cuda_9.0.176_384.81_linux-run.run --silent --toolkit --samples --override
 
 ### Installing OpenCV
 
