@@ -76,7 +76,7 @@ Unzip this snapshot of source in your home directory:
 
     https://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.13/opencv-2.4.13.zip/download
 
-The instructions for install opencv are based off of this guide [here](http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html).
+The instructions for install opencv are based off of this guide [here](https://docs.opencv.org/3.3.1/d7/d9f/tutorial_linux_install.html).
 
 Download this source tarball
 
@@ -104,8 +104,6 @@ Build, replace the number for with the number of cores you have (This will take 
 Install
 
     sudo make install
-
-Remember to switch back to gcc6 once OpenCV is installed.
 
 ### Setting up a workspace with `wstool`
 
