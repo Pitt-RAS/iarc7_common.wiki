@@ -58,7 +58,7 @@ This snippet was originally derived from here: https://gist.github.com/applicati
 
 ### Installing CUDA (NVIDIA cards only, non-NVIDIA users can skip this part)
 
-Enable NVIDIA drivers (this depends on what GPU you have, you'll need to look up instructions online)
+Enable NVIDIA drivers (this depends on what GPU you have, you'll need to look up instructions online). Might start here: http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
 Download the CUDA 9 package
 
