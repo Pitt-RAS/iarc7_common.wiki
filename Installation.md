@@ -6,11 +6,11 @@ Note: The default install instructions for these packages will not work.  You ca
 
 - [Ubuntu 16.04](#ubuntu-1604)
 - [ROS Kinetic](#installing-ros-kinetic)
-- [gcc6 and gcc5](#installing-gcc6)
+- [gcc7 and gcc5](#installing-gcc7)
 - [CUDA](#installing-cuda-nvidia-cards-only-non-nvidia-users-can-skip-this-part)
+- [OpenCV 2.4.13](#installing-opencv)
 - [wstool](#setting-up-a-workspace-with-wstool)
 - [Morse](#installing-morse)
-- [OpenCV 2.4.13](#installing-opencv)
 
 ### [Misc Other Instructions](#miscellaneous-other-notes)
 
