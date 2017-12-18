@@ -72,7 +72,7 @@ Download the CUDA 9 package
 
 Switch to gcc5
 
-    sudo update-alternatives --config gcc
+    sudo update-alternatives --set gcc /usr/bin/gcc-5
 
 It is easiest to install OpenCV from source given that we are using a specific version. Use version 3.3.1.
 
@@ -106,6 +106,8 @@ Install
     sudo make install
 
 Remember to switch back to gcc6 once OpenCV is installed.
+
+    sudo update-alternatives --set gcc /usr/bin/gcc-6
 
 ### Setting up a workspace with `wstool`
 
