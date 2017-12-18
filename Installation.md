@@ -72,10 +72,6 @@ Download the CUDA 9 package
 
 It is easiest to install OpenCV from source given that we are using a specific version. Use version 3.3.1.
 
-Unzip this snapshot of source in your home directory:
-
-    https://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.13/opencv-2.4.13.zip/download
-
 The instructions for install opencv are based off of this guide [here](https://docs.opencv.org/3.3.1/d7/d9f/tutorial_linux_install.html).
 
 Download this source tarball
