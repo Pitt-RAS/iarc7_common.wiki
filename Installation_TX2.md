@@ -43,3 +43,5 @@ sudo cp /home/ubuntu/i2c_change/modified-i2c-100Khz.dtb /boot/tegra210-jetson-tx
 Change dtb to new one
 sudo vim /boot/extlinux/extlinux.conf
 sudo reboot
+
+http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/
