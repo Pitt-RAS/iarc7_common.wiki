@@ -149,6 +149,29 @@ Download the repos:
 
     wstool init src iarc7_common/main.rosinstall
 
+CPU USERS ONLY. You need to remove two repositories related to computer vision and comment out launching the vision node in your launch files.
+
+    cd ~/iarc7/src && \
+    wstool remove iarc7_vision && \
+    wstool remove vision_opencv && \
+    rm -rf iarc7_vision vision_opencv
+
+To avoid launching the vision node edit the passive stack launch file
+
+    nano ~/iarc7/src/iarc7_launch/launch/passive_stack.launch
+
+Change
+
+    <include file="$(find iarc7_vision)/launch/vision_node.launch">
+        <arg name="platform" value="$(arg platform)" />
+    </include>
+
+to
+
+    <!-- <include file="$(find iarc7_vision)/launch/vision_node.launch">
+        <arg name="platform" value="$(arg platform)" />
+    </include>-->
+
 Install dependencies:
 
     rosdep install --from-paths src --ignore-src --rosdistro=kinetic -y
