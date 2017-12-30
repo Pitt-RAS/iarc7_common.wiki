@@ -13,7 +13,7 @@ Currently the launch files that launch the whole system are:
 The ones that can be most easily used if you want to test out your shiny new simulator are takeoff_land.launch, takeoff_translate_land.launch, and track_roomba.launch.
 
 To launch a particular launch file in the sim run
-`roslaunch iarc7_launch launchfilename.launch sim:=true`
+`roslaunch iarc7_launch launchfilename.launch platform:=sim`
 
 If you don't include the sim:=true part it will complain about not being able to find the launch file for the lidar because it doesn't exist on your system.
 
