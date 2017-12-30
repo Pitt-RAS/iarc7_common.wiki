@@ -7,7 +7,7 @@ Note: The default install instructions for these packages will not work.  You ca
 - [Ubuntu 16.04](#ubuntu-1604)
 - [ROS Kinetic](#installing-ros-kinetic)
 - [gcc6 and gcc5](#installing-gcc6)
-- [CUDA](#installing-cuda-cpu-only-users-too)
+- [CUDA](#install-cuda-cpu-only-users-too)
 - [OpenCV 3.3.1](#installing-opencv)
 - [wstool](#setting-up-a-workspace-with-wstool)
 - [Morse](#installing-morse)
