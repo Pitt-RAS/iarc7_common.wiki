@@ -7,8 +7,8 @@ Note: The default install instructions for these packages will not work.  You ca
 - [Ubuntu 16.04](#ubuntu-1604)
 - [ROS Kinetic](#installing-ros-kinetic)
 - [gcc6 and gcc5](#installing-gcc6)
-- [CUDA](#install-cuda-cpu-only-users-too)
-- [OpenCV 3.3.1](#installing-opencv)
+- [CUDA](#install-cuda-cpu-only-users-can-ignore)
+- [OpenCV 3.3.1](#installing-opencv-cpu-only-users-can-ignore)
 - [wstool](#setting-up-a-workspace-with-wstool)
 - [Morse](#installing-morse)
 
@@ -56,7 +56,7 @@ Run the following, you can copy and paste as one command:
 
 This snippet was originally derived from here: https://gist.github.com/application2000/73fd6f4bf1be6600a2cf9f56315a2d91
 
-### Install CUDA (cpu only users too)
+### Install CUDA (cpu only users can ignore)
 
 Enable NVIDIA drivers (this depends on what GPU you have, you'll need to look up instructions online). Might start here: http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
@@ -70,7 +70,7 @@ Download the CUDA 9 package
     chmod +x cuda_9.0.176_384.81_linux-run.run && \
     sudo ./cuda_9.0.176_384.81_linux-run.run --silent --toolkit --samples --override
 
-### Installing OpenCV
+### Installing OpenCV (cpu only users can ignore)
 
 Switch to gcc5
 
