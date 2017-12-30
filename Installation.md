@@ -7,7 +7,7 @@ Note: The default install instructions for these packages will not work.  You ca
 - [Ubuntu 16.04](#ubuntu-1604)
 - [ROS Kinetic](#installing-ros-kinetic)
 - [gcc6 and gcc5](#installing-gcc6)
-- [CUDA](#installing-cuda-nvidia-cards-only-non-nvidia-users-can-skip-this-part)
+- [CUDA](#installing-cuda-cpu-only-users-too)
 - [OpenCV 3.3.1](#installing-opencv)
 - [wstool](#setting-up-a-workspace-with-wstool)
 - [Morse](#installing-morse)
@@ -56,9 +56,11 @@ Run the following, you can copy and paste as one command:
 
 This snippet was originally derived from here: https://gist.github.com/application2000/73fd6f4bf1be6600a2cf9f56315a2d91
 
-### Installing CUDA (NVIDIA cards only, non-NVIDIA users can skip this part)
+### Install CUDA (cpu only users too)
 
 Enable NVIDIA drivers (this depends on what GPU you have, you'll need to look up instructions online). Might start here: http://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
+
+CPU only users do not need a driver. However, they do need to install CUDA so that opencv3 can build with CUDA, which is necessary to build iarc7_vision.
 
 Download the CUDA 9 package
 
@@ -97,7 +99,20 @@ Setup build directory
     cd release && \
     cmake -D CMAKE_BUILD_TYPE=Release -D CUDA_FAST_MATH=ON -D CMAKE_INSTALL_PREFIX=/usr/local ..;
 
-If desired you can limit the number of CUDA architectures built. You can use ccmake (cmakes ncurses gui) to edit the list of gpu architectures being built. Find your gpu's compute capability [here](https://developer.nvidia.com/cuda-gpus).
+In order to not have a super long build time the number of CUDA architectures built needs to be limited.
+
+Install ccmake.
+
+    sudo apt-get install cmake-curses-gui
+
+Run ccmake.
+
+    cd ~/iarc7/opencv-3.3.1/release && \
+    ccmake .
+
+Edit the CUDA_ARCH_BIN variable to only contain your gpu architecture (cpu only users can use 5.0 its been tested). Find your gpu's compute capability [here](https://developer.nvidia.com/cuda-gpus).
+
+Press 'c' then 'g' to exit and configure.
 
 Build, replace the number for with the number of cores you have (This will take a hot minute)
 
