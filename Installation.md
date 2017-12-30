@@ -97,6 +97,8 @@ Setup build directory
     cd release && \
     cmake -D CMAKE_BUILD_TYPE=Release -D CUDA_FAST_MATH=ON -D CMAKE_INSTALL_PREFIX=/usr/local ..;
 
+If desired you can limit the number of CUDA architectures built. You can use ccmake (cmakes ncurses gui) to edit the list of gpu architectures being built. Find your gpu's compute capability [here](https://developer.nvidia.com/cuda-gpus).
+
 Build, replace the number for with the number of cores you have (This will take a hot minute)
 
     make -j4
