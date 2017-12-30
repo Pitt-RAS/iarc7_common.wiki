@@ -173,6 +173,12 @@ to
         <arg name="platform" value="$(arg platform)" />
     </include>-->
 
+To replace the cameras enable ground_truth_camera_localization in the simulator.
+
+    nano ~/iarc7/src/iarc7_simulator/param/morse.yaml
+
+#### END CPU USERS ONLY
+
 Install dependencies:
 
     rosdep install --from-paths src --ignore-src --rosdistro=kinetic -y
