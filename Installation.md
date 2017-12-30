@@ -8,7 +8,7 @@ Note: The default install instructions for these packages will not work.  You ca
 - [ROS Kinetic](#installing-ros-kinetic)
 - [gcc6 and gcc5](#installing-gcc6)
 - [CUDA](#installing-cuda-nvidia-cards-only-non-nvidia-users-can-skip-this-part)
-- [OpenCV 2.4.13](#installing-opencv)
+- [OpenCV 3.3.1](#installing-opencv)
 - [wstool](#setting-up-a-workspace-with-wstool)
 - [Morse](#installing-morse)
 
