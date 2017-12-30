@@ -149,7 +149,8 @@ Download the repos:
 
     wstool init src iarc7_common/main.rosinstall
 
-CPU USERS ONLY. You need to remove two repositories related to computer vision and comment out launching the vision node in your launch files.
+#### CPU USERS ONLY.
+You need to remove two repositories related to computer vision and comment out launching the vision node in your launch files.
 
     cd ~/iarc7/src && \
     wstool remove iarc7_vision && \
