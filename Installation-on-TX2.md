@@ -11,7 +11,7 @@ http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia
 ### Flashing
 
 Flash Jetson with modified jetpack using [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
-
+t includes a bunch of things that would conflict with IARC's stack. Specifically, it tries to overwrite everything in vision_opencv and install the ros-kinetic-librealsense package and install librealsense).
 **NOTE:** Do not specify the configuration extension when trying to use flash.sh. Just the file name without the extension.
 
 It's best if you don't install anything you don't have to when running the Jetpack installer.
@@ -195,8 +195,7 @@ The script below is derived from the linux install instructions from the legacy 
     mkdir build && \
     cd build && \
     cmake .. -DBUILD_EXAMPLES:BOOL=true && \
-    make -j6 && \
-    sudo make install;
+    make -j6;
 
 Next we need the ros-kinetic-realsense_camera package but it can't be installed from apt-get because it tries to intall librealsense from ros-kinetic-librealsense. **Note:** the rosdep below installs different versions of everything from vision_opencv but I think that's ok because of overlays.
 
