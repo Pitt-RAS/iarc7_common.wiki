@@ -3,7 +3,7 @@
 Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 flight stack.
 
 These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARC team.
-
+http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/
 * Linux for Tegra 28.1
 * Jetson TX2
 * Orbitty Carrier Boardhttps://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sharing-resolution-problem-without-real-monitor/post/5159559/#515955
@@ -168,13 +168,11 @@ Very easy to do from the graphical settings dialog.
 
 ### Realsense
 
-Just use Jetson Hacks script. Clone and run from the iarc7 directory.
-
 **Note:** This was not done on the 1-2-18 image.
 
-https://github.com/jetsonhacks/installLibrealsenseTX2
-
 Add "uvcvideo" to /etc/modules so that it is loaded on startup.
+
+Run the Jetson hacks installation script. [Article](http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/) [Repo](https://github.com/jetsonhacks/installLibrealsenseTX2)
 
 ### Cloning
 
