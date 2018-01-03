@@ -117,6 +117,7 @@ https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
 ### Set up the workspace
 
     sudo apt-get install python-wstool -y && \
+    sudo apt-get install ros-kinetic-rosserial && \
     mkdir -p ~/iarc7/src && \
     cd ~/iarc7 && \
     git clone https://github.com/Pitt-RAS/iarc7_common.git && \
@@ -124,6 +125,7 @@ https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
     wstool init src iarc7_common/main.rosinstall && \
     cd ~/iarc7/src && \
     git clone https://github.com/Pitt-RAS/gscam.git && \
+    git clone https://github.com/robopeak/rplidar_ros.git && \
     cd ~/iarc7 && \
     rosdep install --from-paths src --ignore-src --rosdistro=kinetic -y && \
     catkin_make && \
