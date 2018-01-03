@@ -90,6 +90,7 @@ It can be activated with `systemctl enable high-performance.service`
 ### OpenCV
 
     sudo update-alternatives --set gcc /usr/bin/gcc-5 && \
+    mkdir ~/iarc7 && \
     cd ~/iarc7 && \
     wget https://github.com/opencv/opencv/archive/3.3.1.tar.gz && \
     tar -xvsf 3.3.1.tar.gz && \
