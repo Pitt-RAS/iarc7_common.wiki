@@ -49,7 +49,7 @@ This snippet was originally derived from here: https://gist.github.com/applicati
 ### Jetson High Performance
 
 Setting up Jetson list card:
-Max performance is enabled by a systemd service (high-performance.service) that calls a shell script (/home/ubuntu/high_performance.sh)
+Max performance is enabled by a systemd service (high-performance.service) that calls a shell script (/home/ubuntu/high_performance.sh). Note that the script pauses for 65 seconds to avoid conflicting with NVIDIA messing with the clocks and performance levels. This means that if you log in immediately after rebooting only four cores will be initially available.
 
 #### high_performance.sh
 
