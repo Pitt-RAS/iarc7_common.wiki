@@ -161,7 +161,8 @@ Very easy to do from the graphical settings dialog.
     sudo ./flash.sh -r -k APP -G system.img jetson-tx2 mmcblk0p1
 
 #### Restore an image
-* Place a system.img in the same directory as flash.sh
+* Place a system.img in Jetpack/64_TX2/Linux_for_Tegra_tx2/bootloader
+* Run the below command in the same directory as flash.sh
 
     sudo ./flash.sh -r jetson-tx2 mmcblk0p1
 
