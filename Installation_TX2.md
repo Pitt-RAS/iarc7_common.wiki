@@ -182,7 +182,7 @@ https://github.com/jetsonhacks/installLibrealsenseTX2
 * Place a system.img in Jetpack/64_TX2/Linux_for_Tegra_tx2/bootloader
 * Run the below command in the same directory as flash.sh
 
-    `sudo ./flash.sh -r jetson-tx2 mmcblk0p1`
+    `sudo ./flash.sh -r orbitty mmcblk0p1`
 
 https://elinux.org/Jetson/TX2_Cloning
 
