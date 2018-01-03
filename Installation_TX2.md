@@ -92,7 +92,7 @@ It can be activated with `systemctl enable high-performance.service`
     sudo update-alternatives --set gcc /usr/bin/gcc-5 && \
     cd ~/iarc7 && \
     wget https://github.com/opencv/opencv/archive/3.3.1.tar.gz && \
-    tar -xvsf 3.3.1.tar.gz;
+    tar -xvsf 3.3.1.tar.gz && \
     sudo apt-get install build-essential -y && \
     sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev -y && \
     sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev -y && \
