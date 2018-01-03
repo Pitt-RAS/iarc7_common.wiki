@@ -156,7 +156,7 @@ Set "Notify me of a new Ubuntu version" to "Never".
 
 Uninstall update manager
 
-    `sudo apt-get remove update-manager`
+    sudo apt-get remove update-manager
 
 ### Set time zone
 
@@ -176,13 +176,13 @@ https://github.com/jetsonhacks/installLibrealsenseTX2
 * Put Jetson into recovery mode.
 * Goto jetpack installation
 
-    sudo ./flash.sh -r -k APP -G system.img jetson-tx2 mmcblk0p1
+    `sudo ./flash.sh -r -k APP -G system.img jetson-tx2 mmcblk0p1`
 
 #### Restore an image
 * Place a system.img in Jetpack/64_TX2/Linux_for_Tegra_tx2/bootloader
 * Run the below command in the same directory as flash.sh
 
-    sudo ./flash.sh -r jetson-tx2 mmcblk0p1
+    `sudo ./flash.sh -r jetson-tx2 mmcblk0p1`
 
 https://elinux.org/Jetson/TX2_Cloning
 
