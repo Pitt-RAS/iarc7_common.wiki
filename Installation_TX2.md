@@ -18,7 +18,7 @@ Update everything till everything is updated and autoremoved etc etc.
 
 ### Install packages that the team likes (working list)
 
-    sudo apt-get install htop git
+    sudo apt-get install htop git pip
 
 ### Install ROS
 
@@ -135,6 +135,29 @@ https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
 Set the ROS_IP variable so that remote nodes can receiver from topics.
 
     echo "export ROS_IP=ipaddressofjetson" >> ~/.bashrc
+
+### Enable VNC
+
+Ubuntu comes with a built in VNC server. Connect the Jetson to a display and check a box to enable it. Also allow automatic login so that the server can always be accessed. Command line setup of Vino is technically possible but its way easier to just connect the display.
+
+### Disable automatic updating
+
+**12-2-18** At first software and updates would note open [this](https://askubuntu.com/questions/789966/software-updates-crashes-and-will-not-open) fixed it.
+
+Disable automatic updates using the software and updates dialog. Unless you want the drone to update the kernel while flying.
+
+### Set time zone
+
+Very easy to do from the graphical settings dialog.
+
+### Making Images
+
+* Put Jetson into recovery mode.
+* Goto jetpack installation
+
+    sudo ./flash.sh -r -k APP -G system.img jetson-tx2 mmcblk0p1
+
+https://elinux.org/Jetson/TX2_Cloning
 
 ## Old notes kept for historical value
 
