@@ -2,7 +2,7 @@ https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sh
 
 Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 flight stack.
 
-These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARhttps://github.com/jetsonhacks/installLibrealsenseTX2C team.
+These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARC team.
 
 ### Flashing
 
