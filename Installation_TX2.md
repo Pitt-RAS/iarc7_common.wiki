@@ -8,6 +8,8 @@ These instructions are not intended to be a step by step guide. They are notes f
 
 Flash Jetson with modified jetpack using [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
 
+**NOTE:** Do not specify the configuration extension when trying to use flash.sh. Just the file name without the extension.
+
 It's best if you don't install anything you don't have to when running the Jetpack installer.
 
 Only install CUDA. The media package may have been installed as well. Do not flash the image again since that was done when following the Connect Tech BSP instructions.
@@ -152,10 +154,15 @@ Very easy to do from the graphical settings dialog.
 
 ### Making Images
 
+#### Make an image
 * Put Jetson into recovery mode.
 * Goto jetpack installation
 
     sudo ./flash.sh -r -k APP -G system.img jetson-tx2 mmcblk0p1
+
+#### Restore an image
+* Place a system.img in the same directory as flash.sh
+    sudo ./flash.sh -r jetson-tx2 mmcblk0p1
 
 https://elinux.org/Jetson/TX2_Cloning
 
