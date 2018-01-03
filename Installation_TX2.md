@@ -87,11 +87,6 @@ It can be activated with `systemctl enable high-performance.service`
     [Install]
     WantedBy=multi-user.target
 
-### Enable CP210x for rplidar A2
-
-https://developer.nvidia.com/embedded/develop/software
-Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
-
 ### OpenCV
 
     sudo update-alternatives --set gcc /usr/bin/gcc-5 && \
@@ -113,6 +108,13 @@ Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
 http://dev.t7.ai/jetson/opencv/
 
 https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
+
+## Old notes kept for historical value
+
+### Enable CP210x for rplidar A2
+
+https://developer.nvidia.com/embedded/develop/software
+Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
 
 ### DTB Editing
 
