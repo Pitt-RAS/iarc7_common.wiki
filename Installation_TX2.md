@@ -3,7 +3,7 @@ https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sh
 Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 flight stack.
 
 These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARhttps://github.com/jetsonhacks/installLibrealsenseTX2C team.
-1) through windows built in LAN and printer sharing 2) Printer down stairs, far away from router, next to my dad’s windows desktop 3) see answer to #2, 4) this has nothing to do with the PI
+
 ### Flashing
 
 Flash Jetson with modified jetpack using [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
