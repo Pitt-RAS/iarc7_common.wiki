@@ -114,6 +114,22 @@ http://dev.t7.ai/jetson/opencv/
 
 https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
 
+### Set up the workspace
+
+    sudo apt-get install python-wstool && \
+    mkdir -p ~/iarc7/src && \
+    cd ~/iarc7 && \
+    git clone https://github.com/Pitt-RAS/iarc7_common.git && \
+    source /opt/ros/kinetic/setup.bash && \
+    wstool init src iarc7_common/main.rosinstall && \
+    cd ~/iarc7/src && \
+    git clone https://github.com/Pitt-RAS/gscam.git && \
+    cd ~/iarc7 && \
+    rosdep install --from-paths src --ignore-src --rosdistro=kinetic -y && \
+    catkin_make && \
+    echo "source ~/iarc7/devel/setup.bash" >> ~/.bashrc && \
+    source ~/.bashrc;
+
 ## Old notes kept for historical value
 
 ### Enable CP210x for rplidar A2
