@@ -8,7 +8,9 @@ These instructions are not intended to be a step by step guide. They are notes f
 
 Flash Jetson with modified jetpack using [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
 
-It's easier if you don't install anything you don't have to when running the Jetpack installer. Only the tegra base image and CUDA were installed.
+It's best if you don't install anything you don't have to when running the Jetpack installer.
+
+Only install CUDA. The media package may have been installed as well. Do not flash the image again since that was done when following the Connect Tech BSP instructions.
 
 ### Update all packages
 
@@ -97,7 +99,7 @@ It can be activated with `systemctl enable high-performance.service`
     sudo apt-get install build-essential -y && \
     sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev -y && \
     sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev -y && \
-    sudo apt-get install libv4l-dev v4l-utils qv4l2 v4l2ucp && \
+    sudo apt-get install libv4l-dev v4l-utils qv4l2 v4l2ucp -y && \
     cd ~/iarc7/opencv-3.3.1 && \
     mkdir release && \
     cd release && \
@@ -105,6 +107,8 @@ It can be activated with `systemctl enable high-performance.service`
     make -j6 && \
     sudo make install && \
     sudo update-alternatives --set gcc /usr/bin/gcc-6;
+
+**1-2-18** The above command segfaulted in the middle of compilation once.
 
 http://dev.t7.ai/jetson/opencv/
 
