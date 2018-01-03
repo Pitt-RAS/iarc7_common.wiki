@@ -24,7 +24,9 @@ Update everything till everything is updated and autoremoved etc etc.
 
 ### Install packages that the team likes (working list)
 
-    sudo apt-get install htop git pip
+    sudo apt-get install htop git pip && \
+    git config --global user.email "ras@pitt.edu" && \
+    git config --global user.name "pittras";
 
 ### Install ROS
 
