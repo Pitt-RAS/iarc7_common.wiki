@@ -174,11 +174,15 @@ Very easy to do from the graphical settings dialog.
 
 Add "uvcvideo" to /etc/modules so that it is loaded on startup.
 
-Build and install the custom librealsense branch from PittRAS. This includes the removal of UVC detection, a minor version bump, and a special reset function that makes all programs using this abort when exiting. The firmware reset allows the camera to be reconnected to when applications launch again.
+Build and install the custom librealsense branch from PittRAS. This includes a special reset function resets the program when execution ends. Without it the camera cannot be connected to again. Unfortunately this makes uvc SIGABRT and the program crashes.
 
-**Note:** The uvc drivers do not need to be patched as realsense docs suggest.
+We want to install from source for two reasons. The firmware reset hack and because the ros-kinetic-librealsense installs a bunch of headers that aren't needed.
 
-    cd ~ && \
+The script below is derived from the linux install instructions from the legacy branch.
+
+**Note:** The uvc drivers do not need to be patched as realsense docs and jetson hacks suggest. It works without it.
+
+    cd ~/iarc7/src && \
     git clone https://github.com/Pitt-RAS/librealsense && \
     cd librealsense && \
     sudo apt-get update && sudo apt-get upgrade -y && \
@@ -194,8 +198,18 @@ Build and install the custom librealsense branch from PittRAS. This includes the
     make -j6 && \
     sudo make install;
 
+Next we need the ros-kinetic-realsense_camera package but it can't be installed from apt-get because it tries to intall librealsense from ros-kinetic-librealsense. **Note:** the rosdep below installs different versions of everything from vision_opencv but I think that's ok because of overlays.
+
+    cd ~/iarc7/src && \
+    git clone https://github.com/intel-ros/realsense.git && \
+    rosdep install --from-paths src --ignore-src -r -y && \
+    cd ~/iarc7 && \
+    catkin_make;
+
 #### Realsense Resources
-Jetson Hacks article on setting up realsense cameras [Article](http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/)
+Jetson Hacks [article](http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/) on setting up realsense cameras. Do not use this, it uses an old release when the legacy branch should be used. It also says the uvc module needs to be updated which is incorrect for the TX2.
+
+Jetson Hacks [article](http://www.jetsonhacks.com/2017/03/29/intel-realsense-package-for-ros-on-nvidia-jetson-tx2/) on using the realsense r200 with ROS on the TX2. Mentions the ros-kinetic-librealsense and ros-kinetic-realsense_camera packages. We don't install ros-kinetic-librealsense because it installs a bunch of headers that are incorrect and the firmware reset hack is needed. We do use ros-kinetic-realsense_camera directly from apt-get.
 
 Discussion on UVC detection [removal](https://github.com/IntelRealSense/librealsense/issues/563).
 Discussion on firmware [reset](https://github.com/IntelRealSense/librealsense/issues/43).
