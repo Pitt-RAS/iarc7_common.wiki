@@ -1,18 +1,117 @@
-http://dev.t7.ai/jetson/opencv/
+## Introduction
 
-https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
+Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 flight stack.
+
+These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARC team.
+
+### Flashing
+
+Flash Jetson with modified jetpack using [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
+
+It's easier if you don't install anything you don't have to when running the Jetpack installer. Only the tegra base image and CUDA were installed.
+
+### Update all packages
+
+Update everything till everything is updated and autoremoved etc etc.
+
+### Install packages that the team likes (working list)
+
+    sudo apt-get install htop git
+
+### Install ROS
+
+Use [standard instructions](http://wiki.ros.org/Installation/UbuntuARM)
+
+    sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" >                     
+    /etc/apt/sources.list.d/ros-latest.list' && \
+    sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 0xB01FA116 && \
+    sudo apt-get update && \
+    sudo apt-get install ros-kinetic-ros-base && \
+    sudo rosdep init && \
+    rosdep update
+
+### Installing gcc6
+
+Run the following, you can copy and paste as one command:
+
+    sudo apt-get update && \
+    sudo apt-get install build-essential software-properties-common -y && \
+    sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && \
+    sudo apt-get update && \
+    sudo apt-get install gcc-snapshot -y && \
+    sudo apt-get update && \
+    sudo apt-get install gcc-6 g++-6 -y && \
+    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6 && \
+    sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 60 --slave /usr/bin/g++ g++ /usr/bin/g++-5;
+
+This snippet was originally derived from here: https://gist.github.com/application2000/73fd6f4bf1be6600a2cf9f56315a2d91
+
+### Jetson High Performance
 
 Setting up Jetson list card:
 Max performance is enabled by a systemd service (high-performance.service) that calls a shell script (/home/ubuntu/high_performance.sh)
 
+#### high_performance.sh
+
+`#!/usr/bin/env sh`
+`sleep 65`
+`echo 1 > /sys/devices/system/cpu/cpu1/online`
+`echo 1 > /sys/devices/system/cpu/cpu2/online`
+`echo 1 > /sys/devices/system/cpu/cpu3/online`
+`echo 1 > /sys/devices/system/cpu/cpu4/online`
+`echo 1 > /sys/devices/system/cpu/cpu5/online`
+
+`echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`
+`echo performance > /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor`
+
+`echo 1120000000 > /sys/devices/17000000.gp10b/devfreq/17000000.gp10b/min_freq`
+
+`echo 1600000000 > /sys/kernel/debug/bpmp/debug/clk/emc/rate`
+`echo 1 > /sys/kernel/debug/bpmp/debug/clk/emc/mrq_rate_locked`
+
+#### high-performance.service
+
+`[Unit]`
+`Description=Turn up performance`
+
+`[Service]`
+`Type=oneshot`
+`ExecStart=/home/ubuntu/high_performance.sh`
+
+`[Install]`
+`WantedBy=multi-user.target`
+
+### Enable CP210x for rplidar A2
+
+https://developer.nvidia.com/embedded/develop/software
 Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
+
+### OpenCV
+
+    sudo update-alternatives --set gcc /usr/bin/gcc-5 && \
+    cd ~/iarc7 && \
+    wget https://github.com/opencv/opencv/archive/3.3.1.tar.gz && \
+    tar -xvsf 3.3.1.tar.gz;
+    sudo apt-get install build-essential -y && \
+    sudo apt-get install cmake git libgtk2.0-dev pkg-config libavcodec-dev libavformat-dev libswscale-dev -y && \
+    sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev -y && \
+    sudo apt-get install libv4l-dev v4l-utils qv4l2 v4l2ucp && \
+    cd ~/iarc7/opencv-3.3.1 && \
+    mkdir release && \
+    cd release && \
+    cmake -D CMAKE_BUILD_TYPE=Release -D CUDA_FAST_MATH=ON -D CMAKE_INSTALL_PREFIX=/usr/local CUDA_ARCH_BIN="6.2" WITH_LIBV4L=ON ENABLE_PRECOMPILED_HEADERS=OFF ENABLE_NEON=ON BUILD_TESTS=OFF BUILD_PERF_TESTS=OFF BUILD_EXAMPLES=OFF .. && \
+    make -j6 && \
+    sudo make install;
+
+http://dev.t7.ai/jetson/opencv/
+
+https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
+
+### DTB Editing
 
 http://elinux.org/Jetson/TX2_DTB
 https://devtalk.nvidia.com/default/topic/1001443/jetson-tx2/extlinux-conf-fdt-no-longer-used-for-dtb-file-specification-/1
 
-https://developer.nvidia.com/embedded/develop/software
-
-DTB stuff on July 16:
 https://devtalk.nvidia.com/default/topic/1001771/jetson-tx2/no-usb-support-on-custom-base-carrier-board/2
 
 dtc -I dtb -o dts extracted.dts /boot/tegra186-quill-p3310-1000-c03-00-base.dtb
@@ -20,15 +119,6 @@ dtc -I dtb -o dts extracted.dts /boot/tegra186-quill-p3310-1000-c03-00-base.dtb
 The guys device tree compiler commands are wrong but the idea is correct
 
 https://devtalk.nvidia.com/default/topic/1001264/jetson-tx2/tx2-uarts/post/5125725/#5125725
-
-i2c May 31:
-sudo usermod -aG i2c ubuntu
-
-and reboot to access the i2c device
-
-You HAVE TO USE sudo i2cdetect -y -r 1 on the jetson. You have to have the -r
-
-You also need to own the serial port or something. chown works but there must be a better solution
 
 http://elinux.org/Jetson/TX1_SPI#Patching_the_New_DTS
 
@@ -44,4 +134,12 @@ Change dtb to new one
 sudo vim /boot/extlinux/extlinux.conf
 sudo reboot
 
-http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/
+### i2c notes
+
+sudo usermod -aG i2c ubuntu
+
+and reboot to access the i2c device
+
+You HAVE TO USE sudo i2cdetect -y -r 1 on the jetson. You have to have the -r
+
+You also need to own the serial port or something. chown works but there must be a better solution
