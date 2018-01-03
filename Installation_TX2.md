@@ -107,7 +107,8 @@ Cygnal Integrated Products, Inc. CP210x UART Bridge / myAVR mySmartUSB light
     cd release && \
     cmake -D CMAKE_BUILD_TYPE=Release -D CUDA_FAST_MATH=ON -D CMAKE_INSTALL_PREFIX=/usr/local CUDA_ARCH_BIN="6.2" WITH_LIBV4L=ON ENABLE_PRECOMPILED_HEADERS=OFF ENABLE_NEON=ON BUILD_TESTS=OFF BUILD_PERF_TESTS=OFF BUILD_EXAMPLES=OFF .. && \
     make -j6 && \
-    sudo make install;
+    sudo make install && \
+    sudo update-alternatives --set gcc /usr/bin/gcc-6;
 
 http://dev.t7.ai/jetson/opencv/
 
