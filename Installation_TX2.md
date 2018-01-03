@@ -142,7 +142,7 @@ Set the ROS_IP variable so that remote nodes can receiver from topics.
 
 Ubuntu comes with a built in VNC server. Connect the Jetson to a display and check a box to enable it. Also allow automatic login so that the server can always be accessed. Command line setup of Vino is technically possible but its way easier to just connect the display.
 
-Use [this](https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sharing-resolution-problem-without-real-monitor/post/5159559/#5159559) to enable 1920x1080 resolution with the default display.
+Use [this](https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sharing-resolution-problem-without-real-monitor/post/5159559/#5159559) to enable a higher resolution for the default display.
 
 ### Disable automatic updating
 
