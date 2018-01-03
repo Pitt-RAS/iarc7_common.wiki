@@ -174,7 +174,33 @@ Very easy to do from the graphical settings dialog.
 
 Add "uvcvideo" to /etc/modules so that it is loaded on startup.
 
-Run the Jetson hacks installation script. [Article](http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/) [Repo](https://github.com/jetsonhacks/installLibrealsenseTX2)
+Build and install the custom librealsense branch from PittRAS. This includes the removal of UVC detection, a minor version bump, and a special reset function that makes all programs using this abort when exiting. The firmware reset allows the camera to be reconnected to when applications launch again.
+
+**Note:** The uvc drivers do not need to be patched as realsense docs suggest.
+
+    cd ~ && \
+    git clone https://github.com/Pitt-RAS/librealsense && \
+    cd librealsense && \
+    sudo apt-get update && sudo apt-get upgrade -y && \
+    sudo apt-get install libusb-1.0-0-dev pkg-config -y && \
+    sudo apt-get install qtcreator -y && \
+    sudo apt-get install cmake-curses-gui -y && \
+    sudo scripts/install_qt.sh && \
+    sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/ && \
+    sudo udevadm control --reload-rules && udevadm trigger && \
+    mkdir build && \
+    cd build && \
+    cmake .. -DBUILD_EXAMPLES:BOOL=true && \
+    make -j6 && \
+    sudo make install;
+
+#### Realsense Resources
+Jetson Hacks article on setting up realsense cameras [Article](http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/)
+
+Discussion on UVC detection [removal](https://github.com/IntelRealSense/librealsense/issues/563).
+Discussion on firmware [reset](https://github.com/IntelRealSense/librealsense/issues/43).
+
+Update [camera firmware](https://downloadcenter.intel.com/download/25044/Intel-RealSense-Depth-Camera-Manager-DCM-).
 
 ### Cloning
 
