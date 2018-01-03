@@ -150,6 +150,14 @@ Use [this](https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1
 
 Disable automatic updates using the software and updates dialog. Unless you want the drone to update the kernel while flying.
 
+Set "Automatically Check for Updates" to "Never".
+Set "When there are security updates" to "Display Immediately".
+Set "Notify me of a new Ubuntu version" to "Never".
+
+Uninstall update manager
+
+    `sudo apt-get remove update-manager`
+
 ### Set time zone
 
 Very easy to do from the graphical settings dialog.
