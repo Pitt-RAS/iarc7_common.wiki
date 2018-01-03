@@ -124,7 +124,7 @@ https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
     source /opt/ros/kinetic/setup.bash && \
     wstool init src iarc7_common/main.rosinstall && \
     cd ~/iarc7/src && \
-    git clone https://github.com/Pitt-RAS/gscam.git && \
+    git clone -b iarc7 https://github.com/Pitt-RAS/gscam.git && \
     git clone https://github.com/robopeak/rplidar_ros.git && \
     cd ~/iarc7 && \
     rosdep install --from-paths src --ignore-src --rosdistro=kinetic -y && \
