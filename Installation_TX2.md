@@ -2,7 +2,7 @@
 
 Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 flight stack.
 
-These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARC team.
+These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARhttps://github.com/jetsonhacks/installLibrealsenseTX2C team.
 1) through windows built in LAN and printer sharing 2) Printer down stairs, far away from router, next to my dad’s windows desktop 3) see answer to #2, 4) this has nothing to do with the PI
 ### Flashing
 
@@ -152,7 +152,15 @@ Disable automatic updates using the software and updates dialog. Unless you want
 
 Very easy to do from the graphical settings dialog.
 
-### Making Images
+### Realsense
+
+Just use Jetson Hacks script. Clone and run from the iarc7 directory.
+
+**Note:** This was not done on the 1-2-18 image.
+
+https://github.com/jetsonhacks/installLibrealsenseTX2
+
+### Cloning
 
 #### Make an image
 * Put Jetson into recovery mode.
