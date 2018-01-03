@@ -1,6 +1,6 @@
 ## Installation
 ### [On PC](Installation)
-### [Jetson TX2](Installation_TX2)
+### [Jetson TX2](Installation-TX2)
 
 ## [Software](Software-Overview)
 
