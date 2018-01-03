@@ -116,7 +116,7 @@ https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
 
 ### Set up the workspace
 
-    sudo apt-get install python-wstool && \
+    sudo apt-get install python-wstool -y && \
     mkdir -p ~/iarc7/src && \
     cd ~/iarc7 && \
     git clone https://github.com/Pitt-RAS/iarc7_common.git && \
