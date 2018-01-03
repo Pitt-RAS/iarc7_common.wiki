@@ -53,33 +53,39 @@ Max performance is enabled by a systemd service (high-performance.service) that 
 
 #### high_performance.sh
 
-`#!/usr/bin/env sh`
-`sleep 65`
-`echo 1 > /sys/devices/system/cpu/cpu1/online`
-`echo 1 > /sys/devices/system/cpu/cpu2/online`
-`echo 1 > /sys/devices/system/cpu/cpu3/online`
-`echo 1 > /sys/devices/system/cpu/cpu4/online`
-`echo 1 > /sys/devices/system/cpu/cpu5/online`
+Make sure to: `chmod +x ~/high_performance.sh`
 
-`echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor`
-`echo performance > /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor`
+    #!/usr/bin/env sh
+    sleep 65
+    echo 1 > /sys/devices/system/cpu/cpu1/online
+    echo 1 > /sys/devices/system/cpu/cpu2/online
+    echo 1 > /sys/devices/system/cpu/cpu3/online
+    echo 1 > /sys/devices/system/cpu/cpu4/online
+    echo 1 > /sys/devices/system/cpu/cpu5/online
 
-`echo 1120000000 > /sys/devices/17000000.gp10b/devfreq/17000000.gp10b/min_freq`
+    echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+    echo performance > /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor
 
-`echo 1600000000 > /sys/kernel/debug/bpmp/debug/clk/emc/rate`
-`echo 1 > /sys/kernel/debug/bpmp/debug/clk/emc/mrq_rate_locked`
+    echo 1120000000 > /sys/devices/17000000.gp10b/devfreq/17000000.gp10b/min_freq
+
+    echo 1600000000 > /sys/kernel/debug/bpmp/debug/clk/emc/rate
+    echo 1 > /sys/kernel/debug/bpmp/debug/clk/emc/mrq_rate_locked
 
 #### high-performance.service
 
-`[Unit]`
-`Description=Turn up performance`
+Systemd files are located in /etc/systemd/system/
 
-`[Service]`
-`Type=oneshot`
-`ExecStart=/home/ubuntu/high_performance.sh`
+It can be activated with `systemctl enable high-performance.service`
 
-`[Install]`
-`WantedBy=multi-user.target`
+    [Unit]
+    Description=Turn up performance
+
+    [Service]
+    Type=oneshot
+    ExecStart=/home/ubuntu/high_performance.sh
+
+    [Install]
+    WantedBy=multi-user.target
 
 ### Enable CP210x for rplidar A2
 
