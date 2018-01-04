@@ -18,6 +18,7 @@
 ### [Flight Controller](Flight-Controller)
 - [v1.0 - Cleanflight](Drone-V1.0---Cleanflight)
 - [v2.0 - Pixhawk](Pixhawk)
+- [Ardupilot Notes](Ardupilot-Notes)
 
 ### [[Perception]]
 - [Obstacle Detection](Obstacle-Detection)
