@@ -2,7 +2,7 @@
 
 Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 flight stack.
 
-These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on thencoding_e 2017-18 IARC team.
+These instructions are not in#Parameters]tended to be a step by step guide. They are notes for the people who normally set the TX2 up on thencoding_e 2017-18 IARC team.
 http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/
 * Linux for Tegra 28.1
 * Jetson TX2
@@ -206,11 +206,11 @@ Next we need the ros-kinetic-realsense_camera package but it can't be installed 
     catkin_make;
 
 #### Realsense Resources
-Relevant github (repo)[https://github.com/IntelRealSense/librealsense/tree/legacy] (not the default)
+Relevant github [repo](https://github.com/IntelRealSense/librealsense/tree/legacy) (not the default)
 
-(Video modes)[https://github.com/IntelRealSense/librealsense/blob/legacy/doc/supported_video_formats.pdf]
+[Video modes](https://github.com/IntelRealSense/librealsense/blob/legacy/doc/supported_video_formats.pdf)
 
-(Realsense Camera)[http://wiki.ros.org/realsense_camera]
+[Realsense Camera](http://wiki.ros.org/realsense_camera)
 
 Jetson Hacks [article](http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/) on setting up realsense cameras. Do not use this, it uses an old release when the legacy branch should be used. It also says the uvc module needs to be updated which is incorrect for the TX2.
 
