@@ -14,10 +14,23 @@ Below is a step by step of how PX4 is configured.
 
 **Note:** Pressing the "apply and restart" button from the airframes selection resets the airframe even if you didn't change it and you have to start calibration over.
 
+### General Settings
 * Airframe: Generic Quadrotor X
 * Autopilot Orientation: ROTATION_ROLL_180
 * Accelerometer, Gyro, Mag calibration done as normal
 * Radio done as usual
-* Flight Mode: Kill-CH7, Offboard-CH6, Mode-CH5, FM1-Stab, FM2-Stab, FM6-Acro
+* Flight Mode: Kill-CH7, Offboard-CH6, Mode-CH9, FM1-Stab, FM2-Stab, FM6-Acro
 
-   Channel 6 is used for offboard because the Switch A on the Taranis is finicky so it wouldn't always select flight modes properly.
+   Channel 9 is used for offboard because the Switch A (CH6) on the Taranis is finicky so it wouldn't always select flight modes properly.
+
+### Custom Arming Settings
+
+The intent of these settings are to allow arming without the safety switch as that requires somebody to stick their arm into the drone and move arming and disarming to a switch. Disarming with the throttle+yaw combination takes too long to disarm and is a safety concern.
+
+* CBRK_USB_CHK: 197848 - So that USB can be connected when Arming
+* CBRK_IO_CHK: 197848 - So that the safety switch is not needed
+* COM_RC_ARM_HYST: 30000 - Takes 30 seconds to arm with the throttle+yaw.
+                           Intent is to disable this mode of arming.
+* RC_MAP_ARM_SW: CH5 - Use CH5 to arm and disarm the quadrotor
+* RC_ARMSWITCH_TH: 0.25 - Default, threshold for arming with the switch.
+
