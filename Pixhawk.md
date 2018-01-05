@@ -2,6 +2,7 @@
 
 IARC 2017-2018 uses a Pixhawk 1 with custom firmware.
 
+# Configuration
 ## Parameter Backup and Restoration
 
 QGroundControl allows parameters to be backed up to a .params file from the parameters menu. However restoration can take as many as 3 to 4 attempts. [This](https://github.com/PX4/Firmware/issues/5328) PX4 Firmware issue discusses and mentions that its fixed which doesn't appear to be true. See the relevant [QGroundControl issue](https://github.com/mavlink/qgroundcontrol/issues/3951) that says it isn't fixed yet.
@@ -34,3 +35,12 @@ The intent of these settings are to allow arming without the safety switch as th
 * RC_MAP_ARM_SW: CH5 - Use CH5 to arm and disarm the quadrotor
 * RC_ARMSWITCH_TH: 0.25 - Default, threshold for arming with the switch.
 
+## Mavros
+
+Mavros installation [instructions](https://github.com/mavlink/mavros/tree/master/mavros#installation)
+
+Easy to copy and paste commands
+    sudo apt-get install ros-indigo-mavros && \
+wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh && \
+    chmod +x install_geographiclib_datasets.sh && \
+    sudo ./install_geographiclib_datasets.sh;
