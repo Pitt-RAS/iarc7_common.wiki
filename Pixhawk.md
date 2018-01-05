@@ -35,6 +35,10 @@ The intent of these settings are to allow arming without the safety switch as th
 * RC_MAP_ARM_SW: CH5 - Use CH5 to arm and disarm the quadrotor
 * RC_ARMSWITCH_TH: 0.25 - Default, threshold for arming with the switch.
 
+### Custom EKF settings
+
+The magnetometer needs to be disabled since flight occurs in an indoor environment. The barometer also needs to be disabled.
+
 ## Mavros
 
 Mavros installation [instructions](https://github.com/mavlink/mavros/tree/master/mavros#installation)
