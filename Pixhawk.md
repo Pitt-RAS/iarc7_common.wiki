@@ -39,6 +39,9 @@ The intent of these settings are to allow arming without the safety switch as th
 
 The magnetometer needs to be disabled since flight occurs in an indoor environment. The barometer also needs to be disabled.
 
+* EKF2_MAG_TYPE: 3 - Disables magnetometer **check this actually works in source code**
+* EKF2_HGT_MODE: 2 - enable range sensor **Currently off because of V0.1**
+
 ## Mavros
 
 Mavros installation [instructions](https://github.com/mavlink/mavros/tree/master/mavros#installation)
