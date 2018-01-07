@@ -144,6 +144,16 @@ It can be activated with `systemctl enable high-performance.service`
     [Install]
     WantedBy=multi-user.target
 
+### Install gstreamer
+
+    sudo add-apt-repository universe
+    sudo add-apt-repository multiverse
+    sudo apt-get update
+    sudo apt-get install gstreamer1.0-tools gstreamer1.0-alsa gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav
+    sudo apt-get install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev libgstreamer-plugins-bad1.0-dev
+
+https://devtalk.nvidia.com/default/topic/1018967/jetson-tx2/how-to-install-gstreamer-1-12-2-/post/5188410/#5188410
+
 ### OpenCV
 
     sudo update-alternatives --set gcc /usr/bin/gcc-5 && \
