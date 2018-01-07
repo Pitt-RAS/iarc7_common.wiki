@@ -2,16 +2,16 @@
 
 Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 flight stack.
 
-These instructions are not in#Parameters]tended to be a step by step guide. They are notes for the people who normally set the TX2 up on thencoding_e 2017-18 IARC team.
-http://www.jetsonhacks.com/2017/08/14/intel-realsense-camera-librealsense-nvidia-jetson-tx-dev-kits/
+These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARC team.
+
 * Linux for Tegra 28.1
 * Jetson TX2
-* Orbitty Carrier Boardhttps://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sharing-resolution-problem-without-real-monitor/post/5159559/#515955
+* Orbitty Carrier Board
 
 ### Flashing
 
 Flash Jetson with modified jetpack using [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
-t includes a bunch of things that would conflict with IARC's stack. Specifically, it tries to overwrite everything in vision_opencv and install the ros-kinetic-librealsense package and install librealsense).
+
 **NOTE:** Do not specify the configuration extension when trying to use flash.sh. Just the file name without the extension.
 
 It's best if you don't install anything you don't have to when running the Jetpack installer.
