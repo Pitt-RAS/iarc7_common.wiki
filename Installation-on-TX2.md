@@ -8,11 +8,7 @@ These instructions are not intended to be a step by step guide. They are notes f
 * Jetson TX2
 * Orbitty Carrier Board
 
-### Flashingcd ~/iarc7/src && \cd ~/iarc7/src && \
-git clone https://github.com/intel-ros/realsense.git && \
-rosdep install --from-paths src --ignore-src -r -y && \
-cd ~/iarc7 && \
-catkin_make;
+### Flashing
 
 Download Jetpack and install the [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
 
