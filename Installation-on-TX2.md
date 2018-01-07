@@ -5,14 +5,10 @@ Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 fligh
 These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARC team.
 
 * Linux for Tegra 28.1
-* Jetson TX2cd ~/iarc7/src && \
-git clone https://github.com/intel-ros/realsense.git && \
-cd ~/iarc7 && \
-rosdep install --from-paths src --ignore-src -r -y && \
-catkin_make;
+* Jetson TX2
 * Orbitty Carrier Board
 
-### Flashingcd ~/iarc7/src && \
+### Flashingcd ~/iarc7/src && \cd ~/iarc7/src && \
 git clone https://github.com/intel-ros/realsense.git && \
 rosdep install --from-paths src --ignore-src -r -y && \
 cd ~/iarc7 && \
