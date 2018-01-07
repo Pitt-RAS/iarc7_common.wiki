@@ -24,7 +24,14 @@ tegra2-iarc
 
 ### i2c access
 
-sudo usermod -aG i2c ubuntu
+    sudo usermod -aG i2c ubuntu
+
+### Serial port
+
+    sudo usermod -aG dialout ubuntu && \
+    sudo apt-get purge modemmanager;
+
+Modem manger is purged because it attempts to control serial ports randomly.
 
 ### Update all packages
 
