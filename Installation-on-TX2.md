@@ -85,6 +85,11 @@ Make sure to: `chmod +x ~/high_performance.sh`
     echo 1600000000 > /sys/kernel/debug/bpmp/debug/clk/emc/rate
     echo 1 > /sys/kernel/debug/bpmp/debug/clk/emc/mrq_rate_locked
 
+    # disable wifi power saving
+    iw dev wlan0 set power_save off
+
+See [this](https://devtalk.nvidia.com/default/topic/995819/jetson-tx1/jetson-tx1-wifi-speed-and-latency/) forum post on wifi power saving.
+ 
 #### high-performance.service
 
 Systemd files are located in /etc/systemd/system/
