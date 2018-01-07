@@ -41,7 +41,7 @@ Modem manger is purged because it attempts to control serial ports randomly.
 
 Update everything till everything is updated and autoremoved etc etc.
 
-At the end run this or software and sources won't open
+At the end run this or software and updates won't open
 
     sudo apt-get install --reinstall apt apt-utils aptdaemon aptdaemon-data update-manager update-manager-core dbus
 
@@ -57,13 +57,13 @@ Uninstall update manager
 
     sudo apt-get remove update-manager
 
-**12-2-18** At first software and updates would note open [this](https://askubuntu.com/questions/789966/software-updates-crashes-and-will-not-open) fixed it.
-
 Disable automatic updates using the software and updates dialog. Unless you want the drone to update the kernel while flying.
 
 Set "Automatically Check for Updates" to "Never".
 Set "When there are security updates" to "Display Immediately".
 Set "Notify me of a new Ubuntu version" to "Never".
+
+Also enable "community" packages in software and updates.
 
 ### Install packages that the team likes (working list)
 
