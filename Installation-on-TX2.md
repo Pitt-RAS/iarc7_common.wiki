@@ -8,7 +8,11 @@ These instructions are not intended to be a step by step guide. They are notes f
 * Jetson TX2
 * Orbitty Carrier Board
 
-### Flashing
+### Flashingcd ~/iarc7/src && \
+git clone https://github.com/intel-ros/realsense.git && \
+rosdep install --from-paths src --ignore-src -r -y && \
+cd ~/iarc7 && \
+catkin_make;
 
 Download Jetpack and install the [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
 
@@ -223,12 +227,16 @@ The script below is derived from the linux install instructions from the legacy 
     cmake .. -DBUILD_EXAMPLES:BOOL=true && \
     make -j6;
 
-Next we need the ros-kinetic-realsense_camera package but it can't be installed from apt-get because it tries to intall librealsense from ros-kinetic-librealsense. **Note:** the rosdep below installs different versions of everything from vision_opencv but I think that's ok because of overlays.
+Next we need the ros-kinetic-realsense_camera package but it can't be installed from apt-get because it tries to intall librealsense from ros-kinetic-librealsense. **Note:** the rosdep below installs different versions of everything from vision_opencv but I think that's ok because of ovcd ~/iarc7/src && \
+git clone https://github.com/intel-ros/realsense.git && \
+rosdep install --from-paths src --ignore-src -r -y && \
+cd ~/iarc7 && \
+catkin_make;erlays.
 
     cd ~/iarc7/src && \
     git clone https://github.com/intel-ros/realsense.git && \
-    rosdep install --from-paths src --ignore-src -r -y && \
     cd ~/iarc7 && \
+    rosdep install --from-paths src --ignore-src -r -y && \
     catkin_make;
 
 #### Realsense Resources
