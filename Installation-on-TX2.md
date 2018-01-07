@@ -214,7 +214,7 @@ The script below is derived from the linux install instructions from the legacy 
     sudo apt-get install libusb-1.0-0-dev pkg-config -y && \
     sudo apt-get install qtcreator -y && \
     sudo apt-get install cmake-curses-gui -y && \
-    sudo scripts/install_qt.sh && \
+    sudo apt-get install qdbus qmlscene qt5-default qt5-qmake qtbase5-dev-tools qtchooser qtdeclarative5-dev xbitmaps xterm libqt5svg5-dev qttools5-dev qtscript5-dev qtdeclarative5-folderlistmodel-plugin qtdeclarative5-controls-plugin -y && \
     sudo cp config/99-realsense-libusb.rules /etc/udev/rules.d/ && \
     sudo udevadm control --reload-rules && udevadm trigger && \
     mkdir build && \
