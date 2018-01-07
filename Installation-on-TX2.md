@@ -24,7 +24,7 @@ Only install CUDA. The media package may have been installed as well. Do not fla
 
 ### Hostname
 
-tegra2-iarc
+    sudo hostname tegra2-iarc
 
 ### i2c access
 
@@ -164,7 +164,7 @@ https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
     echo "source ~/iarc7/devel/setup.bash" >> ~/.bashrc && \
     source ~/.bashrc;
 
-Set the ROS_IP variable so that remote nodes can receiver from topics.
+Set the ROS_IP variable so that remote nodes can receiver from topics. **Not always necesary**
 
     echo "export ROS_IP=ipaddressofjetson" >> ~/.bashrc
 
@@ -176,6 +176,10 @@ Use [this](https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1
 
 ### Disable automatic updating
 
+Uninstall update manager
+
+    sudo apt-get remove update-manager
+
 **12-2-18** At first software and updates would note open [this](https://askubuntu.com/questions/789966/software-updates-crashes-and-will-not-open) fixed it.
 
 Disable automatic updates using the software and updates dialog. Unless you want the drone to update the kernel while flying.
@@ -184,17 +188,11 @@ Set "Automatically Check for Updates" to "Never".
 Set "When there are security updates" to "Display Immediately".
 Set "Notify me of a new Ubuntu version" to "Never".
 
-Uninstall update manager
-
-    sudo apt-get remove update-manager
-
 ### Set time zone
 
 Very easy to do from the graphical settings dialog.
 
 ### Realsense
-
-**Note:** This was not done on the 1-2-18 image.
 
 Add "uvcvideo" to /etc/modules so that it is loaded on startup.
 
