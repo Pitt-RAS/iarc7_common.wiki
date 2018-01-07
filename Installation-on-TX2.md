@@ -81,7 +81,7 @@ Use [standard instructions](http://wiki.ros.org/Installation/UbuntuARM)
     sudo apt-get update && \
     sudo apt-get install ros-kinetic-ros-base && \
     sudo rosdep init && \
-    rosdep update
+    rosdep update;
 
 ### Installing gcc6
 
