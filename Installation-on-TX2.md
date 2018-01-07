@@ -18,6 +18,10 @@ It's best if you don't install anything you don't have to when running the Jetpa
 
 Only install CUDA. The media package may have been installed as well. Do not flash the image again since that was done when following the Connect Tech BSP instructions.
 
+### Hostname
+
+tegra2-iarc
+
 ### Update all packages
 
 Update everything till everything is updated and autoremoved etc etc.
