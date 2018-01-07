@@ -22,6 +22,10 @@ Only install CUDA. The media package may have been installed as well. Do not fla
 
 tegra2-iarc
 
+### i2c access
+
+sudo usermod -aG i2c ubuntu
+
 ### Update all packages
 
 Update everything till everything is updated and autoremoved etc etc.
