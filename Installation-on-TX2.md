@@ -5,7 +5,11 @@ Instructions for setting up a Jetson TX2 to the run the Pitt RAS 2016-2018 fligh
 These instructions are not intended to be a step by step guide. They are notes for the people who normally set the TX2 up on the 2017-18 IARC team.
 
 * Linux for Tegra 28.1
-* Jetson TX2
+* Jetson TX2cd ~/iarc7/src && \
+git clone https://github.com/intel-ros/realsense.git && \
+cd ~/iarc7 && \
+rosdep install --from-paths src --ignore-src -r -y && \
+catkin_make;
 * Orbitty Carrier Board
 
 ### Flashingcd ~/iarc7/src && \
@@ -227,11 +231,7 @@ The script below is derived from the linux install instructions from the legacy 
     cmake .. -DBUILD_EXAMPLES:BOOL=true && \
     make -j6;
 
-Next we need the ros-kinetic-realsense_camera package but it can't be installed from apt-get because it tries to intall librealsense from ros-kinetic-librealsense. **Note:** the rosdep below installs different versions of everything from vision_opencv but I think that's ok because of ovcd ~/iarc7/src && \
-git clone https://github.com/intel-ros/realsense.git && \
-rosdep install --from-paths src --ignore-src -r -y && \
-cd ~/iarc7 && \
-catkin_make;erlays.
+Next we need the ros-kinetic-realsense_camera package but it can't be installed from apt-get because it tries to intall librealsense from ros-kinetic-librealsense. **Note:** the rosdep below installs different versions of everything from vision_opencv but I think that's ok because of overlays.
 
     cd ~/iarc7/src && \
     git clone https://github.com/intel-ros/realsense.git && \
