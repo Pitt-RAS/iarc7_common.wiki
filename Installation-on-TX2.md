@@ -41,9 +41,33 @@ Modem manger is purged because it attempts to control serial ports randomly.
 
 Update everything till everything is updated and autoremoved etc etc.
 
+At the end run this or software and sources won't open
+
+    sudo apt-get install --reinstall apt apt-utils aptdaemon aptdaemon-data update-manager update-manager-core dbus
+
+### Enable VNC
+
+Ubuntu comes with a built in VNC server. Connect the Jetson to a display and check a box to enable it. Also allow automatic login so that the server can always be accessed. Command line setup of Vino is technically possible but its way easier to just connect the display.
+
+Use [this](https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sharing-resolution-problem-without-real-monitor/post/5159559/#5159559) to enable a higher resolution for the default display.
+
+### Disable automatic updating
+
+Uninstall update manager
+
+    sudo apt-get remove update-manager
+
+**12-2-18** At first software and updates would note open [this](https://askubuntu.com/questions/789966/software-updates-crashes-and-will-not-open) fixed it.
+
+Disable automatic updates using the software and updates dialog. Unless you want the drone to update the kernel while flying.
+
+Set "Automatically Check for Updates" to "Never".
+Set "When there are security updates" to "Display Immediately".
+Set "Notify me of a new Ubuntu version" to "Never".
+
 ### Install packages that the team likes (working list)
 
-    sudo apt-get install htop git pip && \
+    sudo apt-get install htop git python-pip && \
     git config --global user.email "ras@pitt.edu" && \
     git config --global user.name "pittras";
 
@@ -167,26 +191,6 @@ https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
 Set the ROS_IP variable so that remote nodes can receiver from topics. **Not always necesary**
 
     echo "export ROS_IP=ipaddressofjetson" >> ~/.bashrc
-
-### Enable VNC
-
-Ubuntu comes with a built in VNC server. Connect the Jetson to a display and check a box to enable it. Also allow automatic login so that the server can always be accessed. Command line setup of Vino is technically possible but its way easier to just connect the display.
-
-Use [this](https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sharing-resolution-problem-without-real-monitor/post/5159559/#5159559) to enable a higher resolution for the default display.
-
-### Disable automatic updating
-
-Uninstall update manager
-
-    sudo apt-get remove update-manager
-
-**12-2-18** At first software and updates would note open [this](https://askubuntu.com/questions/789966/software-updates-crashes-and-will-not-open) fixed it.
-
-Disable automatic updates using the software and updates dialog. Unless you want the drone to update the kernel while flying.
-
-Set "Automatically Check for Updates" to "Never".
-Set "When there are security updates" to "Display Immediately".
-Set "Notify me of a new Ubuntu version" to "Never".
 
 ### Set time zone
 
