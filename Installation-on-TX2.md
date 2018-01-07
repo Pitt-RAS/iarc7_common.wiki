@@ -10,7 +10,11 @@ These instructions are not intended to be a step by step guide. They are notes f
 
 ### Flashing
 
-Flash Jetson with modified jetpack using [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
+Download Jetpack and install the [Connect Tech BSP](http://connecttech.com/resource-center/cti-l4t-nvidia-jetson-board-support-package-release-notes/).
+
+Follow Connect Techs [instructions](http://connecttech.com/resource-center/kdb347-reassigning-disable-serial-debug-connect-tech-tx1-carriers/#top) to disable the serial console on /dev/ttyS0 as its needed for the control board.
+
+Flash the TX2.
 
 **NOTE:** Do not specify the configuration extension when trying to use flash.sh. Just the file name without the extension.
 
