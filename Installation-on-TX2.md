@@ -67,7 +67,7 @@ Also enable "community" packages in software and updates.
 
 ### Install packages that the team likes (working list)
 
-    sudo apt-get install htop git python-pip && \
+    sudo apt-get install htop git python-pip tmux && \
     git config --global user.email "ras@pitt.edu" && \
     git config --global user.name "pittras";
 
