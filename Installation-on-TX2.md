@@ -257,6 +257,30 @@ Discussion on firmware [reset](https://github.com/IntelRealSense/librealsense/is
 
 Update [camera firmware](https://downloadcenter.intel.com/download/25044/Intel-RealSense-Depth-Camera-Manager-DCM-).
 
+### Enabling CDC ACM
+
+CDC ACM is a communication protocol for usb serial devices that is used in the RPLidar and SPF3EVO board. It needs to be enabled by building a kernel module.
+
+    cd ~ && \
+    sudo apt-get install libncurses5-dev libncursesw5-dev && \
+    mkdir kernel && \
+    cd kernel && \
+    wget https://developer.nvidia.com/embedded/dlc/l4t-sources-28-1 && \
+    mv l4t-sources-28-1 l4t-sources-28-1.tbz2 && \
+    tar -xvf l4t-sources-28-1.tbz2 sources/kernel_src-tx2.tbz2 && \
+    tar -xvf sources/kernel_src-tx2.tbz2 && \
+    cd kernel/kernel-4.4 && \
+    zcat /proc/config.gz > .config && \
+    echo CONFIG_USB_ACM=m >> .config && \
+    cp /usr/src/linux-headers-4.4.38-tegra/Module.symvers . && \
+    sed -i "s/CONFIG_LOCALVERSION=\"\"/CONFIG_LOCALVERSION=\"+\"/" .config && \
+    make prepare && \
+    make SUBDIRS=scripts/mod && \
+    make SUBDIRS=drivers/usb/class modules && \
+    sudo cp drivers/usb/class/cdc-acm.ko /lib/modules/4.4.38+/kernel/drivers/usb/class && \
+    sudo bash -c "echo cdc-acm >> /etc/modules" && \
+    sudo depmod -a;
+
 ### Cloning
 
 #### Make an image
