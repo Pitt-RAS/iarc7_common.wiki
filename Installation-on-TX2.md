@@ -197,7 +197,7 @@ https://docs.opencv.org/3.3.1/d6/d15/tutorial_building_tegra_cuda.html
     echo "source ~/iarc7/devel/setup.bash" >> ~/.bashrc && \
     source ~/.bashrc;
 
-Set the ROS_IP variable so that remote nodes can receiver from topics. **Not always necessary**
+Set the ROS_IP variable so that remote nodes can receiver from topics.
 
     echo "export ROS_IP=ipaddressofjetson" >> ~/.bashrc
 
