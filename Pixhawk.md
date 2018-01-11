@@ -52,7 +52,7 @@ wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/inst
     chmod +x install_geographiclib_datasets.sh && \
     sudo ./install_geographiclib_datasets.sh;
 
-##NEW Parameter Settings
+## NEW Parameter Settings
 -SYS_MC_EST_GROUP=1
 -ATT_EXT_HDG_M=1
 -uncheck "fuse baro" in LPE_FUSION
