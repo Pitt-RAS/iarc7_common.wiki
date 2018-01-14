@@ -1,6 +1,7 @@
 ## Installation
 ### [On PC](Installation)
 ### [Jetson TX2](Installation-on-TX2)
+### [[Crazyflie]]
 
 ## [Software](Software-Overview)
 
