@@ -281,6 +281,12 @@ CDC ACM is a communication protocol for usb serial devices that is used in the R
     sudo bash -c "echo cdc-acm >> /etc/modules" && \
     sudo depmod -a;
 
+### Passwordless sudo
+
+https://www.garron.me/en/linux/visudo-command-sudoers-file-sudo-default-editor.html
+
+Use visudo and add "ubuntu ALL=(ALL) NOPASSWD: ALL" at the bottom.
+
 ### Cloning
 
 #### Make an image
