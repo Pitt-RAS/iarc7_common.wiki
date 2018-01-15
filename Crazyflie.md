@@ -15,8 +15,8 @@ Add yourself to the plug dev group.
 
 Create udev rules
 
-    sudo echo "SUBSYSTEM=="usb", ATTRS{idVendor}=="1915", ATTRS{idProduct}=="7777", MODE="0664", GROUP="plugdev"" >> /etc/udev/rules.d/99-crazyradio.rules && \
-    sudo echo "SUBSYSTEM=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", MODE="0664", GROUP="plugdev"" >> /etc/udev/rules.d/99-crazyflie.rules
+    sudo bash -c "echo \"SUBSYSTEM==\"usb\", ATTRS{idVendor}==\"1915\", ATTRS{idProduct}==\"7777\", MODE=\"0664\", GROUP=\"plugdev\"\" >> /etc/udev/rules.d/99-crazyradio.rules" && \
+    sudo bash -c "echo \"SUBSYSTEM==\"usb\", ATTRS{idVendor}==\"0483\", ATTRS{idProduct}==\"5740\", MODE=\"0664\", GROUP=\"plugdev\"\" >> /etc/udev/rules.d/99-crazyflie.rules";
 
 You probably need to reboot after this
 
