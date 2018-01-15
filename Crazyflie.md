@@ -13,10 +13,7 @@ Add yourself to the plug dev group.
     sudo groupadd plugdev && \
     sudo usermod -a -G plugdev <username>
 
-Create udev rules
-
-    sudo bash -c "echo \"SUBSYSTEM==\"usb\", ATTRS{idVendor}==\"1915\", ATTRS{idProduct}==\"7777\", MODE=\"0664\", GROUP=\"plugdev\"\" >> /etc/udev/rules.d/99-crazyradio.rules" && \
-    sudo bash -c "echo \"SUBSYSTEM==\"usb\", ATTRS{idVendor}==\"0483\", ATTRS{idProduct}==\"5740\", MODE=\"0664\", GROUP=\"plugdev\"\" >> /etc/udev/rules.d/99-crazyflie.rules";
+Create udev rules: https://github.com/bitcraze/crazyflie-lib-python#linux
 
 You probably need to reboot after this
 
