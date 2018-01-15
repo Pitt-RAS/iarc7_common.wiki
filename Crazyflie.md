@@ -26,6 +26,6 @@ You probably need to reboot after this
     sudo apt-get install python3 python3-pip python3-pyqt5 -y && \
     git clone https://github.com/bitcraze/crazyflie-clients-python.git && \
     cd crazyflie-clients-python && \
-    pip3 install -e .
+    sudo pip3 install -e .
 
 Instructions derived from [here](https://github.com/bitcraze/crazyflie-clients-python#linux).
