@@ -173,10 +173,6 @@ to
         <arg name="platform" value="$(arg platform)" />
     </include>-->
 
-To replace the cameras enable ground_truth_camera_localization in the simulator.
-
-    nano ~/iarc7/src/iarc7_simulator/param/morse.yaml
-
 #### END CPU USERS ONLY
 
 Install dependencies:
@@ -246,6 +242,14 @@ Now import and compile the sim
     morse import sim && \
     cd ~/iarc7 && \
     catkin_make;
+
+#### CPU USERS ONLY
+
+To replace the cameras, enable ground_truth_camera_localization in the simulator. 
+
+    nano ~/iarc7/src/iarc7_simulator/param/morse.yaml
+
+#### END CPU USERS ONLY
 
 To launch the simulator (It won't do anything, just render the scene) (It will also put a lot of errors in the terminal. Don't worry about it this is just a test)
 
