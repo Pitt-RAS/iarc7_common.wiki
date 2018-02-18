@@ -14,7 +14,7 @@ Download Jetpack and install the [Connect Tech BSP](http://connecttech.com/resou
 
 Follow Connect Techs [instructions](http://connecttech.com/resource-center/kdb347-reassigning-disable-serial-debug-connect-tech-tx1-carriers/#top) to disable the serial console on /dev/ttyS0 as its needed for the control board.
 
-Flash the TX2.
+Flash the TX2. Look [here](http://connecttech.com/pdf/CTIM-ASG003_Manual.pdf) and [here](https://github.com/NVIDIA-Jetson/jetson-trashformers/wiki/Jetson%E2%84%A2-Flashing-and-Setup-Guide-for-a-Connect-Tech-Carrier-Board) if you are having trouble.
 
 **NOTE:** Do not specify the configuration extension when trying to use flash.sh. Just the file name without the extension.
 
