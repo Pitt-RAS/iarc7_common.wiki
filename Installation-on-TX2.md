@@ -175,7 +175,9 @@ https://devtalk.nvidia.com/default/topic/1018967/jetson-tx2/how-to-install-gstre
 
     sudo update-alternatives --set gcc /usr/bin/gcc-5 && \
     mkdir ~/iarc7 && \
-    cd ~/iarc7 && \
+    cd ~/iarc7 && \The following instructions support ROS Indigo, on Ubuntu 14.04, and ROS Kinetic, on Ubutnu 16.04.
+
+
     wget https://github.com/opencv/opencv/archive/3.3.1.tar.gz && \
     tar -xvsf 3.3.1.tar.gz && \
     sudo apt-get install build-essential -y && \
@@ -254,6 +256,9 @@ Next we need the ros-kinetic-realsense_camera package but it can't be installed 
 
     cd ~/iarc7/src && \
     git clone https://github.com/intel-ros/realsense.git && \
+    cd realsense && \
+    git fetch origin indigo-devel && \
+    git checkout indigo-devel && \
     cd ~/iarc7 && \
     rosdep install --from-paths src --ignore-src -r -y && \
     catkin_make;
