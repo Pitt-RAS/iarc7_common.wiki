@@ -24,7 +24,9 @@ Only install CUDA. The media package may have been installed as well. Do not fla
 
 ### Hostname
 
-    sudo hostname tegra2-iarc
+    sudo vi /etc/hostname
+
+Set the hostname to tegra2-iarc
 
 ### i2c access
 
