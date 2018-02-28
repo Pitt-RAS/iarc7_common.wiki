@@ -51,6 +51,8 @@ At the end run this or software and updates won't open
 
 Ubuntu comes with a built in VNC server. Connect the Jetson to a display and check a box to enable it. Also allow automatic login so that the server can always be accessed. Command line setup of Vino is technically possible but its way easier to just connect the display.
 
+Search for "remote desktop" in applications to find and enable. Also enable automatic login of the "nvidia" user.
+
 Use [this](https://devtalk.nvidia.com/default/topic/995621/jetson-tx1/jetson-tx1-desktop-sharing-resolution-problem-without-real-monitor/post/5159559/#5159559) to enable a higher resolution for the default display.
 
 ### Disable automatic updating
@@ -66,6 +68,10 @@ Set "When there are security updates" to "Display Immediately".
 Set "Notify me of a new Ubuntu version" to "Never".
 
 Also enable "community" packages in software and updates.
+
+### Uninstall pckages that the team doesn't like (working list)
+
+    sudo apt-get purge thunderbird libreoffice-*
 
 ### Install packages that the team likes (working list)
 
