@@ -69,7 +69,7 @@ Set "Notify me of a new Ubuntu version" to "Never".
 
 Also enable "community" packages in software and updates.
 
-### Uninstall pckages that the team doesn't like (working list)
+### Uninstall packages that the team doesn't like (working list)
 
     sudo apt-get purge thunderbird libreoffice-*
 
