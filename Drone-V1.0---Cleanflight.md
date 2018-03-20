@@ -60,5 +60,7 @@ The flight controller uses a Mahoney filter to determine its current pitch, roll
 ## 400 Hz Command and Sensor update rate
 The MSP protocol and the baud rate used allows us to update the RC commands from the autopilot to the flight controller at 400 Hz. Additionally, the on-board sensors that are used are updated at 400 Hz. It would be nice if this were higher.
 
+The serial rate has to be increased. This can be done with 'set serial_update_rate_hz = 2000'.
+
 ## Configuration utility uses wireless connection
 The Cleanflight configuration utility operates over a standard serial. This allows cheap serial to Bluetooth modules to be used instead of a physical cable when using the Cleanflight configuration tool. This significantly helps with debugging and PID controller tuning.
